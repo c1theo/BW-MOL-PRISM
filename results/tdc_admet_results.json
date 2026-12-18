@@ -1,0 +1,2076 @@
+{
+  "endpoints": {
+    "dili": {
+      "task_type": "binary",
+      "metric": "roc-auc",
+      "n_train_val": 379,
+      "n_test": 96,
+      "split_audit": {
+        "canon_overlap": 0,
+        "inchikey14_overlap": 0,
+        "murcko_scaffold_overlap": 0
+      },
+      "xtransfer_audit": {
+        "n_aux_features": 21,
+        "total_dropped_aux_molecules": 2167
+      },
+      "official_tdc_prism": [
+        0.94,
+        0.003
+      ],
+      "official_tdc_ablations": {
+        "multikernel": [
+          0.935,
+          0.002
+        ],
+        "catboost": [
+          0.925,
+          0.004
+        ],
+        "lightgbm": [
+          0.935,
+          0.003
+        ],
+        "xgboost": [
+          0.934,
+          0.004
+        ],
+        "fusionnet": [
+          0.918,
+          0.009
+        ],
+        "dmpnn": [
+          0.901,
+          0.008
+        ],
+        "prism": [
+          0.94,
+          0.003
+        ]
+      },
+      "seed_logs": [
+        {
+          "seed": 1,
+          "oof_scores": {
+            "multikernel": 0.886,
+            "catboost": 0.8804,
+            "lightgbm": 0.8747,
+            "xgboost": 0.8599,
+            "fusionnet": 0.87,
+            "dmpnn": 0.8597
+          },
+          "oof_prism": 0.8899,
+          "weights": {
+            "multikernel": 0.2097,
+            "catboost": 0.2186,
+            "lightgbm": 0.1712,
+            "xgboost": 0.0387,
+            "fusionnet": 0.2295,
+            "dmpnn": 0.1323
+          },
+          "test_seed_eval": {
+            "roc-auc": 0.937
+          },
+          "elapsed_s": 69.6
+        },
+        {
+          "seed": 2,
+          "oof_scores": {
+            "multikernel": 0.8805,
+            "catboost": 0.8757,
+            "lightgbm": 0.8737,
+            "xgboost": 0.846,
+            "fusionnet": 0.8667,
+            "dmpnn": 0.8607
+          },
+          "oof_prism": 0.8877,
+          "weights": {
+            "multikernel": 0.2028,
+            "catboost": 0.1369,
+            "lightgbm": 0.0974,
+            "xgboost": 0.1583,
+            "fusionnet": 0.3072,
+            "dmpnn": 0.0974
+          },
+          "test_seed_eval": {
+            "roc-auc": 0.944
+          },
+          "elapsed_s": 64.3
+        },
+        {
+          "seed": 3,
+          "oof_scores": {
+            "multikernel": 0.8743,
+            "catboost": 0.8689,
+            "lightgbm": 0.8711,
+            "xgboost": 0.8546,
+            "fusionnet": 0.8714,
+            "dmpnn": 0.8757
+          },
+          "oof_prism": 0.891,
+          "weights": {
+            "multikernel": 0.0917,
+            "catboost": 0.1307,
+            "lightgbm": 0.081,
+            "xgboost": 0.1156,
+            "fusionnet": 0.326,
+            "dmpnn": 0.255
+          },
+          "test_seed_eval": {
+            "roc-auc": 0.94
+          },
+          "elapsed_s": 67.4
+        },
+        {
+          "seed": 4,
+          "oof_scores": {
+            "multikernel": 0.8784,
+            "catboost": 0.8763,
+            "lightgbm": 0.8761,
+            "xgboost": 0.849,
+            "fusionnet": 0.8685,
+            "dmpnn": 0.861
+          },
+          "oof_prism": 0.8861,
+          "weights": {
+            "multikernel": 0.1588,
+            "catboost": 0.1518,
+            "lightgbm": 0.1238,
+            "xgboost": 0.133,
+            "fusionnet": 0.27,
+            "dmpnn": 0.1627
+          },
+          "test_seed_eval": {
+            "roc-auc": 0.938
+          },
+          "elapsed_s": 63.7
+        },
+        {
+          "seed": 5,
+          "oof_scores": {
+            "multikernel": 0.8843,
+            "catboost": 0.8762,
+            "lightgbm": 0.8757,
+            "xgboost": 0.8555,
+            "fusionnet": 0.8787,
+            "dmpnn": 0.8691
+          },
+          "oof_prism": 0.8958,
+          "weights": {
+            "multikernel": 0.2583,
+            "catboost": 0.0987,
+            "lightgbm": 0.1269,
+            "xgboost": 0.0878,
+            "fusionnet": 0.2585,
+            "dmpnn": 0.1699
+          },
+          "test_seed_eval": {
+            "roc-auc": 0.942
+          },
+          "elapsed_s": 69.1
+        }
+      ],
+      "elapsed_total_s": 367.6
+    },
+    "hia_hou": {
+      "task_type": "binary",
+      "metric": "roc-auc",
+      "n_train_val": 461,
+      "n_test": 117,
+      "split_audit": {
+        "canon_overlap": 0,
+        "inchikey14_overlap": 0,
+        "murcko_scaffold_overlap": 0
+      },
+      "xtransfer_audit": {
+        "n_aux_features": 21,
+        "total_dropped_aux_molecules": 1646
+      },
+      "official_tdc_prism": [
+        0.99,
+        0.001
+      ],
+      "official_tdc_ablations": {
+        "multikernel": [
+          0.989,
+          0.001
+        ],
+        "catboost": [
+          0.986,
+          0.001
+        ],
+        "lightgbm": [
+          0.987,
+          0.001
+        ],
+        "xgboost": [
+          0.984,
+          0.002
+        ],
+        "fusionnet": [
+          0.975,
+          0.004
+        ],
+        "dmpnn": [
+          0.988,
+          0.002
+        ],
+        "prism": [
+          0.99,
+          0.001
+        ]
+      },
+      "seed_logs": [
+        {
+          "seed": 1,
+          "oof_scores": {
+            "multikernel": 0.9544,
+            "catboost": 0.9904,
+            "lightgbm": 0.9831,
+            "xgboost": 0.9576,
+            "fusionnet": 0.9578,
+            "dmpnn": 0.9682
+          },
+          "oof_prism": 0.9891,
+          "weights": {
+            "multikernel": 0.0671,
+            "catboost": 0.3274,
+            "lightgbm": 0.1326,
+            "xgboost": 0.1403,
+            "fusionnet": 0.1383,
+            "dmpnn": 0.1944
+          },
+          "test_seed_eval": {
+            "roc-auc": 0.991
+          },
+          "elapsed_s": 93.1
+        },
+        {
+          "seed": 2,
+          "oof_scores": {
+            "multikernel": 0.9399,
+            "catboost": 0.9852,
+            "lightgbm": 0.9795,
+            "xgboost": 0.9332,
+            "fusionnet": 0.9277,
+            "dmpnn": 0.9496
+          },
+          "oof_prism": 0.9844,
+          "weights": {
+            "multikernel": 0.0623,
+            "catboost": 0.2899,
+            "lightgbm": 0.2414,
+            "xgboost": 0.0972,
+            "fusionnet": 0.1711,
+            "dmpnn": 0.1381
+          },
+          "test_seed_eval": {
+            "roc-auc": 0.989
+          },
+          "elapsed_s": 86.3
+        },
+        {
+          "seed": 3,
+          "oof_scores": {
+            "multikernel": 0.9527,
+            "catboost": 0.9912,
+            "lightgbm": 0.9802,
+            "xgboost": 0.9528,
+            "fusionnet": 0.9706,
+            "dmpnn": 0.9689
+          },
+          "oof_prism": 0.9882,
+          "weights": {
+            "multikernel": 0.1062,
+            "catboost": 0.2898,
+            "lightgbm": 0.1604,
+            "xgboost": 0.0686,
+            "fusionnet": 0.1541,
+            "dmpnn": 0.2207
+          },
+          "test_seed_eval": {
+            "roc-auc": 0.989
+          },
+          "elapsed_s": 97.5
+        },
+        {
+          "seed": 4,
+          "oof_scores": {
+            "multikernel": 0.9506,
+            "catboost": 0.9873,
+            "lightgbm": 0.9793,
+            "xgboost": 0.9579,
+            "fusionnet": 0.9491,
+            "dmpnn": 0.9842
+          },
+          "oof_prism": 0.987,
+          "weights": {
+            "multikernel": 0.046,
+            "catboost": 0.2852,
+            "lightgbm": 0.1933,
+            "xgboost": 0.0577,
+            "fusionnet": 0.1607,
+            "dmpnn": 0.2571
+          },
+          "test_seed_eval": {
+            "roc-auc": 0.991
+          },
+          "elapsed_s": 87.5
+        },
+        {
+          "seed": 5,
+          "oof_scores": {
+            "multikernel": 0.9518,
+            "catboost": 0.9902,
+            "lightgbm": 0.9862,
+            "xgboost": 0.9595,
+            "fusionnet": 0.9708,
+            "dmpnn": 0.9839
+          },
+          "oof_prism": 0.9914,
+          "weights": {
+            "multikernel": 0.0574,
+            "catboost": 0.2567,
+            "lightgbm": 0.1638,
+            "xgboost": 0.0807,
+            "fusionnet": 0.1878,
+            "dmpnn": 0.2535
+          },
+          "test_seed_eval": {
+            "roc-auc": 0.992
+          },
+          "elapsed_s": 94.2
+        }
+      ],
+      "elapsed_total_s": 492.2
+    },
+    "bioavailability_ma": {
+      "task_type": "binary",
+      "metric": "roc-auc",
+      "n_train_val": 512,
+      "n_test": 128,
+      "split_audit": {
+        "canon_overlap": 0,
+        "inchikey14_overlap": 0,
+        "murcko_scaffold_overlap": 0
+      },
+      "xtransfer_audit": {
+        "n_aux_features": 21,
+        "total_dropped_aux_molecules": 1890
+      },
+      "official_tdc_prism": [
+        0.742,
+        0.006
+      ],
+      "official_tdc_ablations": {
+        "multikernel": [
+          0.708,
+          0.001
+        ],
+        "catboost": [
+          0.731,
+          0.011
+        ],
+        "lightgbm": [
+          0.726,
+          0.005
+        ],
+        "xgboost": [
+          0.718,
+          0.01
+        ],
+        "fusionnet": [
+          0.75,
+          0.014
+        ],
+        "dmpnn": [
+          0.723,
+          0.014
+        ],
+        "prism": [
+          0.742,
+          0.006
+        ]
+      },
+      "seed_logs": [
+        {
+          "seed": 1,
+          "oof_scores": {
+            "multikernel": 0.7323,
+            "catboost": 0.7278,
+            "lightgbm": 0.7395,
+            "xgboost": 0.7291,
+            "fusionnet": 0.7217,
+            "dmpnn": 0.6752
+          },
+          "oof_prism": 0.7504,
+          "weights": {
+            "multikernel": 0.1327,
+            "catboost": 0.1124,
+            "lightgbm": 0.1976,
+            "xgboost": 0.3164,
+            "fusionnet": 0.2091,
+            "dmpnn": 0.0317
+          },
+          "test_seed_eval": {
+            "roc-auc": 0.734
+          },
+          "elapsed_s": 83.6
+        },
+        {
+          "seed": 2,
+          "oof_scores": {
+            "multikernel": 0.7385,
+            "catboost": 0.7597,
+            "lightgbm": 0.7522,
+            "xgboost": 0.7311,
+            "fusionnet": 0.7386,
+            "dmpnn": 0.6904
+          },
+          "oof_prism": 0.7666,
+          "weights": {
+            "multikernel": 0.0752,
+            "catboost": 0.2134,
+            "lightgbm": 0.2674,
+            "xgboost": 0.0817,
+            "fusionnet": 0.3276,
+            "dmpnn": 0.0347
+          },
+          "test_seed_eval": {
+            "roc-auc": 0.746
+          },
+          "elapsed_s": 83.0
+        },
+        {
+          "seed": 3,
+          "oof_scores": {
+            "multikernel": 0.7281,
+            "catboost": 0.7128,
+            "lightgbm": 0.7294,
+            "xgboost": 0.7137,
+            "fusionnet": 0.7223,
+            "dmpnn": 0.6821
+          },
+          "oof_prism": 0.7508,
+          "weights": {
+            "multikernel": 0.1554,
+            "catboost": 0.0902,
+            "lightgbm": 0.2137,
+            "xgboost": 0.1824,
+            "fusionnet": 0.2854,
+            "dmpnn": 0.0728
+          },
+          "test_seed_eval": {
+            "roc-auc": 0.744
+          },
+          "elapsed_s": 82.2
+        },
+        {
+          "seed": 4,
+          "oof_scores": {
+            "multikernel": 0.7327,
+            "catboost": 0.727,
+            "lightgbm": 0.7416,
+            "xgboost": 0.7359,
+            "fusionnet": 0.7172,
+            "dmpnn": 0.7097
+          },
+          "oof_prism": 0.7536,
+          "weights": {
+            "multikernel": 0.1163,
+            "catboost": 0.0781,
+            "lightgbm": 0.2772,
+            "xgboost": 0.2008,
+            "fusionnet": 0.2626,
+            "dmpnn": 0.0651
+          },
+          "test_seed_eval": {
+            "roc-auc": 0.748
+          },
+          "elapsed_s": 87.5
+        },
+        {
+          "seed": 5,
+          "oof_scores": {
+            "multikernel": 0.7451,
+            "catboost": 0.7514,
+            "lightgbm": 0.7562,
+            "xgboost": 0.7265,
+            "fusionnet": 0.6917,
+            "dmpnn": 0.6963
+          },
+          "oof_prism": 0.7585,
+          "weights": {
+            "multikernel": 0.2032,
+            "catboost": 0.2603,
+            "lightgbm": 0.229,
+            "xgboost": 0.118,
+            "fusionnet": 0.1445,
+            "dmpnn": 0.045
+          },
+          "test_seed_eval": {
+            "roc-auc": 0.736
+          },
+          "elapsed_s": 83.5
+        }
+      ],
+      "elapsed_total_s": 452.9
+    },
+    "herg": {
+      "task_type": "binary",
+      "metric": "roc-auc",
+      "n_train_val": 523,
+      "n_test": 132,
+      "split_audit": {
+        "canon_overlap": 0,
+        "inchikey14_overlap": 6,
+        "murcko_scaffold_overlap": 0
+      },
+      "xtransfer_audit": {
+        "n_aux_features": 21,
+        "total_dropped_aux_molecules": 742
+      },
+      "official_tdc_prism": [
+        0.842,
+        0.008
+      ],
+      "official_tdc_ablations": {
+        "multikernel": [
+          0.84,
+          0.001
+        ],
+        "catboost": [
+          0.853,
+          0.008
+        ],
+        "lightgbm": [
+          0.848,
+          0.004
+        ],
+        "xgboost": [
+          0.854,
+          0.006
+        ],
+        "fusionnet": [
+          0.772,
+          0.018
+        ],
+        "dmpnn": [
+          0.832,
+          0.015
+        ],
+        "prism": [
+          0.842,
+          0.008
+        ]
+      },
+      "seed_logs": [
+        {
+          "seed": 1,
+          "oof_scores": {
+            "multikernel": 0.869,
+            "catboost": 0.8748,
+            "lightgbm": 0.8633,
+            "xgboost": 0.8565,
+            "fusionnet": 0.8588,
+            "dmpnn": 0.867
+          },
+          "oof_prism": 0.887,
+          "weights": {
+            "multikernel": 0.1697,
+            "catboost": 0.1401,
+            "lightgbm": 0.0972,
+            "xgboost": 0.1456,
+            "fusionnet": 0.2247,
+            "dmpnn": 0.2227
+          },
+          "test_seed_eval": {
+            "roc-auc": 0.831
+          },
+          "elapsed_s": 96.5
+        },
+        {
+          "seed": 2,
+          "oof_scores": {
+            "multikernel": 0.858,
+            "catboost": 0.8761,
+            "lightgbm": 0.8668,
+            "xgboost": 0.8461,
+            "fusionnet": 0.8572,
+            "dmpnn": 0.8274
+          },
+          "oof_prism": 0.879,
+          "weights": {
+            "multikernel": 0.1163,
+            "catboost": 0.2849,
+            "lightgbm": 0.1676,
+            "xgboost": 0.1244,
+            "fusionnet": 0.2253,
+            "dmpnn": 0.0815
+          },
+          "test_seed_eval": {
+            "roc-auc": 0.844
+          },
+          "elapsed_s": 98.9
+        },
+        {
+          "seed": 3,
+          "oof_scores": {
+            "multikernel": 0.8603,
+            "catboost": 0.8828,
+            "lightgbm": 0.8728,
+            "xgboost": 0.8328,
+            "fusionnet": 0.8492,
+            "dmpnn": 0.8576
+          },
+          "oof_prism": 0.8839,
+          "weights": {
+            "multikernel": 0.0537,
+            "catboost": 0.4143,
+            "lightgbm": 0.1914,
+            "xgboost": 0.0155,
+            "fusionnet": 0.1808,
+            "dmpnn": 0.1443
+          },
+          "test_seed_eval": {
+            "roc-auc": 0.847
+          },
+          "elapsed_s": 101.2
+        },
+        {
+          "seed": 4,
+          "oof_scores": {
+            "multikernel": 0.8617,
+            "catboost": 0.8724,
+            "lightgbm": 0.8625,
+            "xgboost": 0.8404,
+            "fusionnet": 0.8493,
+            "dmpnn": 0.8492
+          },
+          "oof_prism": 0.8773,
+          "weights": {
+            "multikernel": 0.1007,
+            "catboost": 0.2797,
+            "lightgbm": 0.1981,
+            "xgboost": 0.1154,
+            "fusionnet": 0.2355,
+            "dmpnn": 0.0706
+          },
+          "test_seed_eval": {
+            "roc-auc": 0.852
+          },
+          "elapsed_s": 97.2
+        },
+        {
+          "seed": 5,
+          "oof_scores": {
+            "multikernel": 0.8675,
+            "catboost": 0.8749,
+            "lightgbm": 0.8742,
+            "xgboost": 0.8344,
+            "fusionnet": 0.8604,
+            "dmpnn": 0.8413
+          },
+          "oof_prism": 0.8842,
+          "weights": {
+            "multikernel": 0.2172,
+            "catboost": 0.2083,
+            "lightgbm": 0.1146,
+            "xgboost": 0.0597,
+            "fusionnet": 0.2372,
+            "dmpnn": 0.163
+          },
+          "test_seed_eval": {
+            "roc-auc": 0.834
+          },
+          "elapsed_s": 97.9
+        }
+      ],
+      "elapsed_total_s": 524.8
+    },
+    "half_life_obach": {
+      "task_type": "regression",
+      "metric": "spearman",
+      "n_train_val": 532,
+      "n_test": 135,
+      "split_audit": {
+        "canon_overlap": 0,
+        "inchikey14_overlap": 0,
+        "murcko_scaffold_overlap": 0
+      },
+      "xtransfer_audit": {
+        "n_aux_features": 21,
+        "total_dropped_aux_molecules": 1794
+      },
+      "official_tdc_prism": [
+        0.597,
+        0.004
+      ],
+      "official_tdc_ablations": {
+        "multikernel": [
+          0.592,
+          0.005
+        ],
+        "catboost": [
+          0.565,
+          0.015
+        ],
+        "lightgbm": [
+          0.561,
+          0.014
+        ],
+        "xgboost": [
+          0.556,
+          0.009
+        ],
+        "fusionnet": [
+          0.604,
+          0.011
+        ],
+        "dmpnn": [
+          0.542,
+          0.009
+        ],
+        "prism": [
+          0.597,
+          0.004
+        ]
+      },
+      "seed_logs": [
+        {
+          "seed": 1,
+          "oof_scores": {
+            "multikernel": 0.522,
+            "catboost": 0.4996,
+            "lightgbm": 0.5229,
+            "xgboost": 0.5066,
+            "fusionnet": 0.5104,
+            "dmpnn": 0.4653
+          },
+          "oof_prism": 0.5413,
+          "weights": {
+            "multikernel": 0.1902,
+            "catboost": 0.0414,
+            "lightgbm": 0.2107,
+            "xgboost": 0.1126,
+            "fusionnet": 0.3226,
+            "dmpnn": 0.1225
+          },
+          "test_seed_eval": {
+            "spearman": 0.599
+          },
+          "elapsed_s": 67.4
+        },
+        {
+          "seed": 2,
+          "oof_scores": {
+            "multikernel": 0.5534,
+            "catboost": 0.5326,
+            "lightgbm": 0.5164,
+            "xgboost": 0.5334,
+            "fusionnet": 0.5632,
+            "dmpnn": 0.5732
+          },
+          "oof_prism": 0.5998,
+          "weights": {
+            "multikernel": 0.1312,
+            "catboost": 0.1253,
+            "lightgbm": 0.0232,
+            "xgboost": 0.0577,
+            "fusionnet": 0.2671,
+            "dmpnn": 0.3955
+          },
+          "test_seed_eval": {
+            "spearman": 0.592
+          },
+          "elapsed_s": 72.1
+        },
+        {
+          "seed": 3,
+          "oof_scores": {
+            "multikernel": 0.5464,
+            "catboost": 0.5546,
+            "lightgbm": 0.5325,
+            "xgboost": 0.5285,
+            "fusionnet": 0.5443,
+            "dmpnn": 0.5514
+          },
+          "oof_prism": 0.5862,
+          "weights": {
+            "multikernel": 0.0829,
+            "catboost": 0.3622,
+            "lightgbm": 0.0038,
+            "xgboost": 0.0107,
+            "fusionnet": 0.1954,
+            "dmpnn": 0.3449
+          },
+          "test_seed_eval": {
+            "spearman": 0.597
+          },
+          "elapsed_s": 73.7
+        },
+        {
+          "seed": 4,
+          "oof_scores": {
+            "multikernel": 0.5314,
+            "catboost": 0.5134,
+            "lightgbm": 0.5145,
+            "xgboost": 0.511,
+            "fusionnet": 0.5257,
+            "dmpnn": 0.5349
+          },
+          "oof_prism": 0.5614,
+          "weights": {
+            "multikernel": 0.1298,
+            "catboost": 0.1367,
+            "lightgbm": 0.0531,
+            "xgboost": 0.1098,
+            "fusionnet": 0.2335,
+            "dmpnn": 0.3371
+          },
+          "test_seed_eval": {
+            "spearman": 0.594
+          },
+          "elapsed_s": 73.6
+        },
+        {
+          "seed": 5,
+          "oof_scores": {
+            "multikernel": 0.5516,
+            "catboost": 0.5515,
+            "lightgbm": 0.5569,
+            "xgboost": 0.5578,
+            "fusionnet": 0.5357,
+            "dmpnn": 0.5467
+          },
+          "oof_prism": 0.5874,
+          "weights": {
+            "multikernel": 0.0424,
+            "catboost": 0.1729,
+            "lightgbm": 0.081,
+            "xgboost": 0.2034,
+            "fusionnet": 0.2111,
+            "dmpnn": 0.2891
+          },
+          "test_seed_eval": {
+            "spearman": 0.603
+          },
+          "elapsed_s": 72.5
+        }
+      ],
+      "elapsed_total_s": 394.1
+    },
+    "caco2_wang": {
+      "task_type": "regression",
+      "metric": "mae",
+      "n_train_val": 728,
+      "n_test": 182,
+      "split_audit": {
+        "canon_overlap": 0,
+        "inchikey14_overlap": 0,
+        "murcko_scaffold_overlap": 0
+      },
+      "xtransfer_audit": {
+        "n_aux_features": 21,
+        "total_dropped_aux_molecules": 969
+      },
+      "official_tdc_prism": [
+        0.305,
+        0.012
+      ],
+      "official_tdc_ablations": {
+        "multikernel": [
+          0.298,
+          0.0
+        ],
+        "catboost": [
+          0.283,
+          0.006
+        ],
+        "lightgbm": [
+          0.293,
+          0.007
+        ],
+        "xgboost": [
+          0.292,
+          0.002
+        ],
+        "fusionnet": [
+          0.322,
+          0.021
+        ],
+        "dmpnn": [
+          0.37,
+          0.011
+        ],
+        "prism": [
+          0.305,
+          0.012
+        ]
+      },
+      "seed_logs": [
+        {
+          "seed": 1,
+          "oof_scores": {
+            "multikernel": 0.3916,
+            "catboost": 0.3892,
+            "lightgbm": 0.3734,
+            "xgboost": 0.3763,
+            "fusionnet": 0.3628,
+            "dmpnn": 0.3552
+          },
+          "oof_prism": 0.3475,
+          "weights": {
+            "multikernel": 0.0946,
+            "catboost": 0.0338,
+            "lightgbm": 0.0842,
+            "xgboost": 0.0964,
+            "fusionnet": 0.3205,
+            "dmpnn": 0.3704
+          },
+          "test_seed_eval": {
+            "mae": 0.319
+          },
+          "elapsed_s": 126.3
+        },
+        {
+          "seed": 2,
+          "oof_scores": {
+            "multikernel": 0.3823,
+            "catboost": 0.3789,
+            "lightgbm": 0.3773,
+            "xgboost": 0.3772,
+            "fusionnet": 0.3719,
+            "dmpnn": 0.3655
+          },
+          "oof_prism": 0.3537,
+          "weights": {
+            "multikernel": 0.1415,
+            "catboost": 0.1178,
+            "lightgbm": 0.0989,
+            "xgboost": 0.077,
+            "fusionnet": 0.244,
+            "dmpnn": 0.3208
+          },
+          "test_seed_eval": {
+            "mae": 0.299
+          },
+          "elapsed_s": 125.1
+        },
+        {
+          "seed": 3,
+          "oof_scores": {
+            "multikernel": 0.3777,
+            "catboost": 0.385,
+            "lightgbm": 0.3687,
+            "xgboost": 0.3687,
+            "fusionnet": 0.3472,
+            "dmpnn": 0.3476
+          },
+          "oof_prism": 0.3361,
+          "weights": {
+            "multikernel": 0.1295,
+            "catboost": 0.017,
+            "lightgbm": 0.0983,
+            "xgboost": 0.0826,
+            "fusionnet": 0.3437,
+            "dmpnn": 0.3289
+          },
+          "test_seed_eval": {
+            "mae": 0.318
+          },
+          "elapsed_s": 130.3
+        },
+        {
+          "seed": 4,
+          "oof_scores": {
+            "multikernel": 0.3788,
+            "catboost": 0.3817,
+            "lightgbm": 0.3683,
+            "xgboost": 0.368,
+            "fusionnet": 0.3581,
+            "dmpnn": 0.3647
+          },
+          "oof_prism": 0.3446,
+          "weights": {
+            "multikernel": 0.1221,
+            "catboost": 0.0,
+            "lightgbm": 0.1369,
+            "xgboost": 0.1357,
+            "fusionnet": 0.3044,
+            "dmpnn": 0.3009
+          },
+          "test_seed_eval": {
+            "mae": 0.301
+          },
+          "elapsed_s": 125.8
+        },
+        {
+          "seed": 5,
+          "oof_scores": {
+            "multikernel": 0.3784,
+            "catboost": 0.384,
+            "lightgbm": 0.3735,
+            "xgboost": 0.3737,
+            "fusionnet": 0.3718,
+            "dmpnn": 0.3581
+          },
+          "oof_prism": 0.3496,
+          "weights": {
+            "multikernel": 0.137,
+            "catboost": 0.0364,
+            "lightgbm": 0.1116,
+            "xgboost": 0.0988,
+            "fusionnet": 0.26,
+            "dmpnn": 0.3562
+          },
+          "test_seed_eval": {
+            "mae": 0.289
+          },
+          "elapsed_s": 125.8
+        }
+      ],
+      "elapsed_total_s": 668.4
+    },
+    "clearance_hepatocyte_az": {
+      "task_type": "regression",
+      "metric": "spearman",
+      "n_train_val": 970,
+      "n_test": 243,
+      "split_audit": {
+        "canon_overlap": 0,
+        "inchikey14_overlap": 0,
+        "murcko_scaffold_overlap": 0
+      },
+      "xtransfer_audit": {
+        "n_aux_features": 21,
+        "total_dropped_aux_molecules": 7256
+      },
+      "official_tdc_prism": [
+        0.495,
+        0.004
+      ],
+      "official_tdc_ablations": {
+        "multikernel": [
+          0.484,
+          0.007
+        ],
+        "catboost": [
+          0.486,
+          0.007
+        ],
+        "lightgbm": [
+          0.495,
+          0.004
+        ],
+        "xgboost": [
+          0.492,
+          0.007
+        ],
+        "fusionnet": [
+          0.472,
+          0.005
+        ],
+        "dmpnn": [
+          0.472,
+          0.004
+        ],
+        "prism": [
+          0.495,
+          0.004
+        ]
+      },
+      "seed_logs": [
+        {
+          "seed": 1,
+          "oof_scores": {
+            "multikernel": 0.5187,
+            "catboost": 0.485,
+            "lightgbm": 0.4946,
+            "xgboost": 0.4967,
+            "fusionnet": 0.4783,
+            "dmpnn": 0.4733
+          },
+          "oof_prism": 0.5284,
+          "weights": {
+            "multikernel": 0.3362,
+            "catboost": 0.0557,
+            "lightgbm": 0.1283,
+            "xgboost": 0.1107,
+            "fusionnet": 0.1915,
+            "dmpnn": 0.1776
+          },
+          "test_seed_eval": {
+            "spearman": 0.501
+          },
+          "elapsed_s": 109.7
+        },
+        {
+          "seed": 2,
+          "oof_scores": {
+            "multikernel": 0.4985,
+            "catboost": 0.4738,
+            "lightgbm": 0.4763,
+            "xgboost": 0.4702,
+            "fusionnet": 0.4825,
+            "dmpnn": 0.4674
+          },
+          "oof_prism": 0.5162,
+          "weights": {
+            "multikernel": 0.2917,
+            "catboost": 0.0875,
+            "lightgbm": 0.0841,
+            "xgboost": 0.0423,
+            "fusionnet": 0.2428,
+            "dmpnn": 0.2516
+          },
+          "test_seed_eval": {
+            "spearman": 0.492
+          },
+          "elapsed_s": 121.2
+        },
+        {
+          "seed": 3,
+          "oof_scores": {
+            "multikernel": 0.503,
+            "catboost": 0.4812,
+            "lightgbm": 0.4799,
+            "xgboost": 0.4776,
+            "fusionnet": 0.4721,
+            "dmpnn": 0.4797
+          },
+          "oof_prism": 0.5291,
+          "weights": {
+            "multikernel": 0.293,
+            "catboost": 0.1091,
+            "lightgbm": 0.0335,
+            "xgboost": 0.0216,
+            "fusionnet": 0.2092,
+            "dmpnn": 0.3336
+          },
+          "test_seed_eval": {
+            "spearman": 0.492
+          },
+          "elapsed_s": 117.4
+        },
+        {
+          "seed": 4,
+          "oof_scores": {
+            "multikernel": 0.4941,
+            "catboost": 0.4558,
+            "lightgbm": 0.4757,
+            "xgboost": 0.4776,
+            "fusionnet": 0.4877,
+            "dmpnn": 0.4954
+          },
+          "oof_prism": 0.5353,
+          "weights": {
+            "multikernel": 0.1453,
+            "catboost": 0.0263,
+            "lightgbm": 0.1063,
+            "xgboost": 0.047,
+            "fusionnet": 0.3327,
+            "dmpnn": 0.3424
+          },
+          "test_seed_eval": {
+            "spearman": 0.492
+          },
+          "elapsed_s": 106.3
+        },
+        {
+          "seed": 5,
+          "oof_scores": {
+            "multikernel": 0.5079,
+            "catboost": 0.4996,
+            "lightgbm": 0.502,
+            "xgboost": 0.5092,
+            "fusionnet": 0.5266,
+            "dmpnn": 0.4875
+          },
+          "oof_prism": 0.5421,
+          "weights": {
+            "multikernel": 0.1265,
+            "catboost": 0.1155,
+            "lightgbm": 0.0372,
+            "xgboost": 0.0931,
+            "fusionnet": 0.3888,
+            "dmpnn": 0.2389
+          },
+          "test_seed_eval": {
+            "spearman": 0.498
+          },
+          "elapsed_s": 116.2
+        }
+      ],
+      "elapsed_total_s": 608.5
+    },
+    "bbb_martins": {
+      "task_type": "binary",
+      "metric": "roc-auc",
+      "n_train_val": 1624,
+      "n_test": 406,
+      "split_audit": {
+        "canon_overlap": 0,
+        "inchikey14_overlap": 1,
+        "murcko_scaffold_overlap": 0
+      },
+      "xtransfer_audit": {
+        "n_aux_features": 21,
+        "total_dropped_aux_molecules": 1972
+      },
+      "official_tdc_prism": [
+        0.921,
+        0.002
+      ],
+      "official_tdc_ablations": {
+        "multikernel": [
+          0.913,
+          0.001
+        ],
+        "catboost": [
+          0.918,
+          0.003
+        ],
+        "lightgbm": [
+          0.918,
+          0.003
+        ],
+        "xgboost": [
+          0.918,
+          0.003
+        ],
+        "fusionnet": [
+          0.895,
+          0.006
+        ],
+        "dmpnn": [
+          0.921,
+          0.007
+        ],
+        "prism": [
+          0.921,
+          0.002
+        ]
+      },
+      "seed_logs": [
+        {
+          "seed": 1,
+          "oof_scores": {
+            "multikernel": 0.9112,
+            "catboost": 0.9044,
+            "lightgbm": 0.9141,
+            "xgboost": 0.9012,
+            "fusionnet": 0.8895,
+            "dmpnn": 0.8974
+          },
+          "oof_prism": 0.9185,
+          "weights": {
+            "multikernel": 0.2369,
+            "catboost": 0.0885,
+            "lightgbm": 0.2084,
+            "xgboost": 0.1457,
+            "fusionnet": 0.1452,
+            "dmpnn": 0.1753
+          },
+          "test_seed_eval": {
+            "roc-auc": 0.922
+          },
+          "elapsed_s": 207.6
+        },
+        {
+          "seed": 2,
+          "oof_scores": {
+            "multikernel": 0.9184,
+            "catboost": 0.9146,
+            "lightgbm": 0.9158,
+            "xgboost": 0.8956,
+            "fusionnet": 0.8992,
+            "dmpnn": 0.9039
+          },
+          "oof_prism": 0.9247,
+          "weights": {
+            "multikernel": 0.2877,
+            "catboost": 0.1928,
+            "lightgbm": 0.1178,
+            "xgboost": 0.0685,
+            "fusionnet": 0.151,
+            "dmpnn": 0.1823
+          },
+          "test_seed_eval": {
+            "roc-auc": 0.923
+          },
+          "elapsed_s": 211.9
+        },
+        {
+          "seed": 3,
+          "oof_scores": {
+            "multikernel": 0.9131,
+            "catboost": 0.9081,
+            "lightgbm": 0.9135,
+            "xgboost": 0.8863,
+            "fusionnet": 0.9026,
+            "dmpnn": 0.9019
+          },
+          "oof_prism": 0.9228,
+          "weights": {
+            "multikernel": 0.2117,
+            "catboost": 0.0658,
+            "lightgbm": 0.2094,
+            "xgboost": 0.065,
+            "fusionnet": 0.2326,
+            "dmpnn": 0.2155
+          },
+          "test_seed_eval": {
+            "roc-auc": 0.92
+          },
+          "elapsed_s": 198.9
+        },
+        {
+          "seed": 4,
+          "oof_scores": {
+            "multikernel": 0.9076,
+            "catboost": 0.9014,
+            "lightgbm": 0.9043,
+            "xgboost": 0.8995,
+            "fusionnet": 0.8718,
+            "dmpnn": 0.9005
+          },
+          "oof_prism": 0.9153,
+          "weights": {
+            "multikernel": 0.3374,
+            "catboost": 0.1205,
+            "lightgbm": 0.0679,
+            "xgboost": 0.029,
+            "fusionnet": 0.1389,
+            "dmpnn": 0.3064
+          },
+          "test_seed_eval": {
+            "roc-auc": 0.918
+          },
+          "elapsed_s": 207.2
+        },
+        {
+          "seed": 5,
+          "oof_scores": {
+            "multikernel": 0.9137,
+            "catboost": 0.9151,
+            "lightgbm": 0.9125,
+            "xgboost": 0.8857,
+            "fusionnet": 0.8977,
+            "dmpnn": 0.8902
+          },
+          "oof_prism": 0.926,
+          "weights": {
+            "multikernel": 0.2086,
+            "catboost": 0.242,
+            "lightgbm": 0.0717,
+            "xgboost": 0.0712,
+            "fusionnet": 0.2451,
+            "dmpnn": 0.1615
+          },
+          "test_seed_eval": {
+            "roc-auc": 0.921
+          },
+          "elapsed_s": 197.6
+        }
+      ],
+      "elapsed_total_s": 1059.1
+    },
+    "lipophilicity_astrazeneca": {
+      "task_type": "regression",
+      "metric": "mae",
+      "n_train_val": 3360,
+      "n_test": 840,
+      "split_audit": {
+        "canon_overlap": 0,
+        "inchikey14_overlap": 0,
+        "murcko_scaffold_overlap": 0
+      },
+      "xtransfer_audit": {
+        "n_aux_features": 21,
+        "total_dropped_aux_molecules": 2462
+      },
+      "official_tdc_prism": [
+        0.469,
+        0.004
+      ],
+      "official_tdc_ablations": {
+        "multikernel": [
+          0.525,
+          0.001
+        ],
+        "catboost": [
+          0.53,
+          0.002
+        ],
+        "lightgbm": [
+          0.528,
+          0.002
+        ],
+        "xgboost": [
+          0.509,
+          0.002
+        ],
+        "fusionnet": [
+          0.484,
+          0.004
+        ],
+        "dmpnn": [
+          0.474,
+          0.004
+        ],
+        "prism": [
+          0.469,
+          0.004
+        ]
+      },
+      "seed_logs": [
+        {
+          "seed": 1,
+          "oof_scores": {
+            "multikernel": 0.5219,
+            "catboost": 0.5547,
+            "lightgbm": 0.5479,
+            "xgboost": 0.5309,
+            "fusionnet": 0.5145,
+            "dmpnn": 0.5255
+          },
+          "oof_prism": 0.4834,
+          "weights": {
+            "multikernel": 0.278,
+            "catboost": 0.0,
+            "lightgbm": 0.0,
+            "xgboost": 0.0367,
+            "fusionnet": 0.348,
+            "dmpnn": 0.3373
+          },
+          "test_seed_eval": {
+            "mae": 0.463
+          },
+          "elapsed_s": 285.0
+        },
+        {
+          "seed": 2,
+          "oof_scores": {
+            "multikernel": 0.5216,
+            "catboost": 0.565,
+            "lightgbm": 0.5519,
+            "xgboost": 0.5379,
+            "fusionnet": 0.5165,
+            "dmpnn": 0.524
+          },
+          "oof_prism": 0.4856,
+          "weights": {
+            "multikernel": 0.3308,
+            "catboost": 0.0,
+            "lightgbm": 0.0,
+            "xgboost": 0.0,
+            "fusionnet": 0.3552,
+            "dmpnn": 0.3139
+          },
+          "test_seed_eval": {
+            "mae": 0.469
+          },
+          "elapsed_s": 279.1
+        },
+        {
+          "seed": 3,
+          "oof_scores": {
+            "multikernel": 0.5261,
+            "catboost": 0.5654,
+            "lightgbm": 0.55,
+            "xgboost": 0.5381,
+            "fusionnet": 0.522,
+            "dmpnn": 0.5296
+          },
+          "oof_prism": 0.4934,
+          "weights": {
+            "multikernel": 0.2952,
+            "catboost": 0.0,
+            "lightgbm": 0.0,
+            "xgboost": 0.0,
+            "fusionnet": 0.3719,
+            "dmpnn": 0.3329
+          },
+          "test_seed_eval": {
+            "mae": 0.473
+          },
+          "elapsed_s": 289.8
+        },
+        {
+          "seed": 4,
+          "oof_scores": {
+            "multikernel": 0.5378,
+            "catboost": 0.5754,
+            "lightgbm": 0.5648,
+            "xgboost": 0.5497,
+            "fusionnet": 0.5383,
+            "dmpnn": 0.5365
+          },
+          "oof_prism": 0.5014,
+          "weights": {
+            "multikernel": 0.3033,
+            "catboost": 0.0,
+            "lightgbm": 0.0,
+            "xgboost": 0.0,
+            "fusionnet": 0.2952,
+            "dmpnn": 0.4014
+          },
+          "test_seed_eval": {
+            "mae": 0.467
+          },
+          "elapsed_s": 289.9
+        },
+        {
+          "seed": 5,
+          "oof_scores": {
+            "multikernel": 0.5249,
+            "catboost": 0.5626,
+            "lightgbm": 0.5491,
+            "xgboost": 0.5338,
+            "fusionnet": 0.5181,
+            "dmpnn": 0.5186
+          },
+          "oof_prism": 0.4835,
+          "weights": {
+            "multikernel": 0.2925,
+            "catboost": 0.0,
+            "lightgbm": 0.0,
+            "xgboost": 0.0038,
+            "fusionnet": 0.3435,
+            "dmpnn": 0.3602
+          },
+          "test_seed_eval": {
+            "mae": 0.472
+          },
+          "elapsed_s": 280.9
+        }
+      ],
+      "elapsed_total_s": 1464.8
+    },
+    "ames": {
+      "task_type": "binary",
+      "metric": "roc-auc",
+      "n_train_val": 5821,
+      "n_test": 1457,
+      "split_audit": {
+        "canon_overlap": 0,
+        "inchikey14_overlap": 3,
+        "murcko_scaffold_overlap": 0
+      },
+      "xtransfer_audit": {
+        "n_aux_features": 21,
+        "total_dropped_aux_molecules": 2580
+      },
+      "official_tdc_prism": [
+        0.872,
+        0.001
+      ],
+      "official_tdc_ablations": {
+        "multikernel": [
+          0.845,
+          0.0
+        ],
+        "catboost": [
+          0.854,
+          0.003
+        ],
+        "lightgbm": [
+          0.86,
+          0.001
+        ],
+        "xgboost": [
+          0.86,
+          0.004
+        ],
+        "fusionnet": [
+          0.862,
+          0.003
+        ],
+        "dmpnn": [
+          0.868,
+          0.002
+        ],
+        "prism": [
+          0.872,
+          0.001
+        ]
+      },
+      "seed_logs": [
+        {
+          "seed": 1,
+          "oof_scores": {
+            "multikernel": 0.8551,
+            "catboost": 0.8537,
+            "lightgbm": 0.8595,
+            "xgboost": 0.8542,
+            "fusionnet": 0.8418,
+            "dmpnn": 0.8504
+          },
+          "oof_prism": 0.8685,
+          "weights": {
+            "multikernel": 0.2252,
+            "catboost": 0.1287,
+            "lightgbm": 0.1583,
+            "xgboost": 0.0979,
+            "fusionnet": 0.2083,
+            "dmpnn": 0.1815
+          },
+          "test_seed_eval": {
+            "roc-auc": 0.87
+          },
+          "elapsed_s": 205.7
+        },
+        {
+          "seed": 2,
+          "oof_scores": {
+            "multikernel": 0.848,
+            "catboost": 0.8481,
+            "lightgbm": 0.8554,
+            "xgboost": 0.8393,
+            "fusionnet": 0.8428,
+            "dmpnn": 0.8553
+          },
+          "oof_prism": 0.8674,
+          "weights": {
+            "multikernel": 0.1517,
+            "catboost": 0.0677,
+            "lightgbm": 0.1337,
+            "xgboost": 0.1248,
+            "fusionnet": 0.2236,
+            "dmpnn": 0.2985
+          },
+          "test_seed_eval": {
+            "roc-auc": 0.871
+          },
+          "elapsed_s": 202.9
+        },
+        {
+          "seed": 3,
+          "oof_scores": {
+            "multikernel": 0.8523,
+            "catboost": 0.8517,
+            "lightgbm": 0.8584,
+            "xgboost": 0.8406,
+            "fusionnet": 0.8328,
+            "dmpnn": 0.8552
+          },
+          "oof_prism": 0.8678,
+          "weights": {
+            "multikernel": 0.1893,
+            "catboost": 0.1558,
+            "lightgbm": 0.1559,
+            "xgboost": 0.0505,
+            "fusionnet": 0.1568,
+            "dmpnn": 0.2917
+          },
+          "test_seed_eval": {
+            "roc-auc": 0.871
+          },
+          "elapsed_s": 197.7
+        },
+        {
+          "seed": 4,
+          "oof_scores": {
+            "multikernel": 0.8565,
+            "catboost": 0.8541,
+            "lightgbm": 0.8608,
+            "xgboost": 0.8589,
+            "fusionnet": 0.8508,
+            "dmpnn": 0.8569
+          },
+          "oof_prism": 0.8734,
+          "weights": {
+            "multikernel": 0.2043,
+            "catboost": 0.0698,
+            "lightgbm": 0.0852,
+            "xgboost": 0.1544,
+            "fusionnet": 0.2488,
+            "dmpnn": 0.2375
+          },
+          "test_seed_eval": {
+            "roc-auc": 0.872
+          },
+          "elapsed_s": 196.5
+        },
+        {
+          "seed": 5,
+          "oof_scores": {
+            "multikernel": 0.8552,
+            "catboost": 0.8539,
+            "lightgbm": 0.8617,
+            "xgboost": 0.8568,
+            "fusionnet": 0.836,
+            "dmpnn": 0.8588
+          },
+          "oof_prism": 0.8705,
+          "weights": {
+            "multikernel": 0.1876,
+            "catboost": 0.102,
+            "lightgbm": 0.1914,
+            "xgboost": 0.102,
+            "fusionnet": 0.1367,
+            "dmpnn": 0.2803
+          },
+          "test_seed_eval": {
+            "roc-auc": 0.874
+          },
+          "elapsed_s": 204.4
+        }
+      ],
+      "elapsed_total_s": 1047.0
+    },
+    "solubility_aqsoldb": {
+      "task_type": "regression",
+      "metric": "mae",
+      "n_train_val": 7985,
+      "n_test": 1997,
+      "split_audit": {
+        "canon_overlap": 0,
+        "inchikey14_overlap": 0,
+        "murcko_scaffold_overlap": 0
+      },
+      "xtransfer_audit": {
+        "n_aux_features": 21,
+        "total_dropped_aux_molecules": 4044
+      },
+      "official_tdc_prism": [
+        0.717,
+        0.002
+      ],
+      "official_tdc_ablations": {
+        "multikernel": [
+          0.777,
+          0.0
+        ],
+        "catboost": [
+          0.845,
+          0.003
+        ],
+        "lightgbm": [
+          0.782,
+          0.003
+        ],
+        "xgboost": [
+          0.741,
+          0.01
+        ],
+        "fusionnet": [
+          0.74,
+          0.005
+        ],
+        "dmpnn": [
+          0.741,
+          0.004
+        ],
+        "prism": [
+          0.717,
+          0.002
+        ]
+      },
+      "seed_logs": [
+        {
+          "seed": 1,
+          "oof_scores": {
+            "multikernel": 0.7468,
+            "catboost": 0.815,
+            "lightgbm": 0.7659,
+            "xgboost": 0.7418,
+            "fusionnet": 0.7505,
+            "dmpnn": 0.7276
+          },
+          "oof_prism": 0.6906,
+          "weights": {
+            "multikernel": 0.1613,
+            "catboost": 0.0,
+            "lightgbm": 0.0799,
+            "xgboost": 0.1183,
+            "fusionnet": 0.3036,
+            "dmpnn": 0.3368
+          },
+          "test_seed_eval": {
+            "mae": 0.715
+          },
+          "elapsed_s": 364.7
+        },
+        {
+          "seed": 2,
+          "oof_scores": {
+            "multikernel": 0.7486,
+            "catboost": 0.8236,
+            "lightgbm": 0.7645,
+            "xgboost": 0.7485,
+            "fusionnet": 0.7449,
+            "dmpnn": 0.7299
+          },
+          "oof_prism": 0.692,
+          "weights": {
+            "multikernel": 0.1943,
+            "catboost": 0.0,
+            "lightgbm": 0.1258,
+            "xgboost": 0.0255,
+            "fusionnet": 0.2865,
+            "dmpnn": 0.3679
+          },
+          "test_seed_eval": {
+            "mae": 0.717
+          },
+          "elapsed_s": 359.4
+        },
+        {
+          "seed": 3,
+          "oof_scores": {
+            "multikernel": 0.7455,
+            "catboost": 0.8236,
+            "lightgbm": 0.7657,
+            "xgboost": 0.7424,
+            "fusionnet": 0.7389,
+            "dmpnn": 0.7355
+          },
+          "oof_prism": 0.6897,
+          "weights": {
+            "multikernel": 0.1651,
+            "catboost": 0.0,
+            "lightgbm": 0.0897,
+            "xgboost": 0.0998,
+            "fusionnet": 0.3057,
+            "dmpnn": 0.3397
+          },
+          "test_seed_eval": {
+            "mae": 0.721
+          },
+          "elapsed_s": 362.6
+        },
+        {
+          "seed": 4,
+          "oof_scores": {
+            "multikernel": 0.751,
+            "catboost": 0.8196,
+            "lightgbm": 0.7647,
+            "xgboost": 0.7436,
+            "fusionnet": 0.7419,
+            "dmpnn": 0.7242
+          },
+          "oof_prism": 0.6871,
+          "weights": {
+            "multikernel": 0.145,
+            "catboost": 0.0,
+            "lightgbm": 0.0601,
+            "xgboost": 0.1049,
+            "fusionnet": 0.3355,
+            "dmpnn": 0.3545
+          },
+          "test_seed_eval": {
+            "mae": 0.714
+          },
+          "elapsed_s": 360.4
+        },
+        {
+          "seed": 5,
+          "oof_scores": {
+            "multikernel": 0.7443,
+            "catboost": 0.8193,
+            "lightgbm": 0.7514,
+            "xgboost": 0.7579,
+            "fusionnet": 0.7458,
+            "dmpnn": 0.7279
+          },
+          "oof_prism": 0.6901,
+          "weights": {
+            "multikernel": 0.1993,
+            "catboost": 0.0,
+            "lightgbm": 0.1773,
+            "xgboost": 0.0116,
+            "fusionnet": 0.2756,
+            "dmpnn": 0.3363
+          },
+          "test_seed_eval": {
+            "mae": 0.717
+          },
+          "elapsed_s": 361.2
+        }
+      ],
+      "elapsed_total_s": 1850.5
+    },
+    "cyp2c9_veith": {
+      "task_type": "binary",
+      "metric": "pr-auc",
+      "n_train_val": 9673,
+      "n_test": 2419,
+      "split_audit": {
+        "canon_overlap": 0,
+        "inchikey14_overlap": 1,
+        "murcko_scaffold_overlap": 0
+      },
+      "xtransfer_audit": {
+        "n_aux_features": 21,
+        "total_dropped_aux_molecules": 4980
+      },
+      "official_tdc_prism": [
+        0.803,
+        0.001
+      ],
+      "official_tdc_ablations": {
+        "multikernel": [
+          0.769,
+          0.0
+        ],
+        "catboost": [
+          0.797,
+          0.001
+        ],
+        "lightgbm": [
+          0.799,
+          0.001
+        ],
+        "xgboost": [
+          0.797,
+          0.002
+        ],
+        "fusionnet": [
+          0.794,
+          0.004
+        ],
+        "dmpnn": [
+          0.79,
+          0.001
+        ],
+        "prism": [
+          0.803,
+          0.001
+        ]
+      },
+      "seed_logs": [
+        {
+          "seed": 1,
+          "oof_scores": {
+            "multikernel": 0.7718,
+            "catboost": 0.8072,
+            "lightgbm": 0.8089,
+            "xgboost": 0.8072,
+            "fusionnet": 0.7845,
+            "dmpnn": 0.802
+          },
+          "oof_prism": 0.8183,
+          "weights": {
+            "multikernel": 0.0729,
+            "catboost": 0.1918,
+            "lightgbm": 0.1331,
+            "xgboost": 0.1439,
+            "fusionnet": 0.1543,
+            "dmpnn": 0.3039
+          },
+          "test_seed_eval": {
+            "pr-auc": 0.804
+          },
+          "elapsed_s": 310.4
+        },
+        {
+          "seed": 2,
+          "oof_scores": {
+            "multikernel": 0.7689,
+            "catboost": 0.7963,
+            "lightgbm": 0.8026,
+            "xgboost": 0.7999,
+            "fusionnet": 0.7821,
+            "dmpnn": 0.7925
+          },
+          "oof_prism": 0.8075,
+          "weights": {
+            "multikernel": 0.1308,
+            "catboost": 0.1077,
+            "lightgbm": 0.2366,
+            "xgboost": 0.1471,
+            "fusionnet": 0.1666,
+            "dmpnn": 0.2112
+          },
+          "test_seed_eval": {
+            "pr-auc": 0.803
+          },
+          "elapsed_s": 299.0
+        },
+        {
+          "seed": 3,
+          "oof_scores": {
+            "multikernel": 0.7611,
+            "catboost": 0.795,
+            "lightgbm": 0.8024,
+            "xgboost": 0.7871,
+            "fusionnet": 0.7801,
+            "dmpnn": 0.7916
+          },
+          "oof_prism": 0.8092,
+          "weights": {
+            "multikernel": 0.1275,
+            "catboost": 0.0689,
+            "lightgbm": 0.2555,
+            "xgboost": 0.124,
+            "fusionnet": 0.1877,
+            "dmpnn": 0.2363
+          },
+          "test_seed_eval": {
+            "pr-auc": 0.804
+          },
+          "elapsed_s": 311.7
+        },
+        {
+          "seed": 4,
+          "oof_scores": {
+            "multikernel": 0.774,
+            "catboost": 0.8033,
+            "lightgbm": 0.8106,
+            "xgboost": 0.8094,
+            "fusionnet": 0.7856,
+            "dmpnn": 0.7955
+          },
+          "oof_prism": 0.8144,
+          "weights": {
+            "multikernel": 0.1352,
+            "catboost": 0.0792,
+            "lightgbm": 0.2056,
+            "xgboost": 0.2298,
+            "fusionnet": 0.1408,
+            "dmpnn": 0.2093
+          },
+          "test_seed_eval": {
+            "pr-auc": 0.803
+          },
+          "elapsed_s": 325.2
+        },
+        {
+          "seed": 5,
+          "oof_scores": {
+            "multikernel": 0.7654,
+            "catboost": 0.7994,
+            "lightgbm": 0.8061,
+            "xgboost": 0.808,
+            "fusionnet": 0.7781,
+            "dmpnn": 0.7945
+          },
+          "oof_prism": 0.812,
+          "weights": {
+            "multikernel": 0.0543,
+            "catboost": 0.1348,
+            "lightgbm": 0.1798,
+            "xgboost": 0.2476,
+            "fusionnet": 0.1754,
+            "dmpnn": 0.2081
+          },
+          "test_seed_eval": {
+            "pr-auc": 0.802
+          },
+          "elapsed_s": 299.0
+        }
+      ],
+      "elapsed_total_s": 1591.6
+    }
+  },
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "architecture": "BW-MOL-PRISM"
+}

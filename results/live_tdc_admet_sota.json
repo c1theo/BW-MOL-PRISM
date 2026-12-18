@@ -1,0 +1,1590 @@
+{
+  "overview_url": "https://tdcommons.ai/benchmark/admet_group/overview/",
+  "endpoints": {
+    "01caco2": {
+      "url": "https://tdcommons.ai/benchmark/admet_group/01caco2/",
+      "title": "Caco2_Wang Leaderboard - TDC",
+      "h1": "",
+      "headers": [
+        "Rank",
+        "Model",
+        "Contact",
+        "Link",
+        "#Params",
+        "MAE"
+      ],
+      "top_rows": [
+        [
+          "1",
+          "CaliciBoost",
+          "Weibin Ren",
+          "GitHub, Paper",
+          "N/A",
+          "0.256 \u00b1 0.006"
+        ],
+        [
+          "2",
+          "XG Boost",
+          "Rob Learsch",
+          "GitHub, Paper",
+          "21",
+          "0.274 \u00b1 0.004"
+        ],
+        [
+          "3",
+          "MapLight",
+          "Jim Notwell",
+          "GitHub, Paper",
+          "N/A",
+          "0.276 \u00b1 0.005"
+        ],
+        [
+          "4",
+          "BaseBoosting",
+          "Andrew Li",
+          "GitHub, Paper",
+          "365,713",
+          "0.285 \u00b1 0.005"
+        ],
+        [
+          "5",
+          "MolMapNet-D",
+          "Shen Wan Xiang",
+          "GitHub, Paper",
+          "407,617",
+          "0.287 \u00b1 0.005"
+        ],
+        [
+          "6",
+          "MapLight + GNN",
+          "Jim Notwell",
+          "GitHub, Paper",
+          "N/A",
+          "0.287 \u00b1 0.005"
+        ],
+        [
+          "7",
+          "XGBoost",
+          "Andrew Li",
+          "GitHub, Paper",
+          "12",
+          "0.289 \u00b1 0.011"
+        ]
+      ],
+      "num_tables": 2
+    },
+    "02hia": {
+      "url": "https://tdcommons.ai/benchmark/admet_group/02hia/",
+      "title": "HIA Leaderboard - TDC",
+      "h1": "",
+      "headers": [
+        "Rank",
+        "Model",
+        "Contact",
+        "Link",
+        "#Params",
+        "AUROC"
+      ],
+      "top_rows": [
+        [
+          "1",
+          "MiniMol",
+          "Blazej Banaszewski",
+          "GitHub, Paper",
+          "N/A",
+          "0.993 \u00b1 0.005"
+        ],
+        [
+          "2",
+          "DeepMol (AutoML)",
+          "DeepMol team",
+          "GitHub, Paper",
+          "N/A",
+          "0.990 \u00b1 0.002"
+        ],
+        [
+          "3",
+          "MapLight + GNN",
+          "Jim Notwell",
+          "GitHub, Paper",
+          "N/A",
+          "0.989 \u00b1 0.001"
+        ],
+        [
+          "4",
+          "RFStacker",
+          "Andrew Li",
+          "GitHub, Paper",
+          "1,858,225",
+          "0.988 \u00b1 0.002"
+        ],
+        [
+          "5",
+          "MapLight",
+          "Jim Notwell",
+          "GitHub, Paper",
+          "N/A",
+          "0.986 \u00b1 0.000"
+        ],
+        [
+          "6",
+          "ADMETrix",
+          "Rohit Singh Yadav",
+          "GitHub, Paper",
+          "N/A",
+          "0.985 \u00b1 0.003"
+        ],
+        [
+          "7",
+          "Chemprop-RDKit",
+          "Kyle Swanson",
+          "GitHub, Paper",
+          "N/A",
+          "0.981 \u00b1 0.002"
+        ]
+      ],
+      "num_tables": 2
+    },
+    "03pgp": {
+      "url": "https://tdcommons.ai/benchmark/admet_group/03pgp/",
+      "title": "Pgp Leaderboard - TDC",
+      "h1": "",
+      "headers": [
+        "Rank",
+        "Model",
+        "Contact",
+        "Link",
+        "#Params",
+        "AUROC"
+      ],
+      "top_rows": [
+        [
+          "1",
+          "MapLight + GNN",
+          "Jim Notwell",
+          "GitHub, Paper",
+          "N/A",
+          "0.938 \u00b1 0.002"
+        ],
+        [
+          "2",
+          "ZairaChem",
+          "Gemma Turon",
+          "GitHub, Paper",
+          "N/A",
+          "0.935 \u00b1 0.006"
+        ],
+        [
+          "3",
+          "MapLight",
+          "Jim Notwell",
+          "GitHub, Paper",
+          "N/A",
+          "0.930 \u00b1 0.002"
+        ],
+        [
+          "4",
+          "SimGCN",
+          "Suman Kalyan Bera",
+          "GitHub, Paper",
+          "1,103,000",
+          "0.929 \u00b1 0.010"
+        ],
+        [
+          "5",
+          "AttrMasking",
+          "Kexin Huang",
+          "GitHub, Paper",
+          "2,067,053",
+          "0.929 \u00b1 0.006"
+        ],
+        [
+          "6",
+          "ContextPred",
+          "Kexin Huang",
+          "GitHub, Paper",
+          "2,067,053",
+          "0.923 \u00b1 0.005"
+        ],
+        [
+          "7",
+          "RDKit2D + MLP (DeepPurpose)",
+          "Kexin Huang",
+          "GitHub, Paper",
+          "633,409",
+          "0.918 \u00b1 0.007"
+        ]
+      ],
+      "num_tables": 2
+    },
+    "04bioav": {
+      "url": "https://tdcommons.ai/benchmark/admet_group/04bioav/",
+      "title": "Bioavailability Leaderboard - TDC",
+      "h1": "",
+      "headers": [
+        "Rank",
+        "Model",
+        "Contact",
+        "Link",
+        "#Params",
+        "AUROC"
+      ],
+      "top_rows": [
+        [
+          "1",
+          "MiniMol",
+          "Blazej Banaszewski",
+          "GitHub, Paper",
+          "N/A",
+          "0.942 \u00b1 0.002"
+        ],
+        [
+          "2",
+          "MapLight + GNN",
+          "Jim Notwell",
+          "GitHub, Paper",
+          "N/A",
+          "0.938 \u00b1 0.002"
+        ],
+        [
+          "3",
+          "ZairaChem",
+          "Gemma Turon",
+          "GitHub, Paper",
+          "N/A",
+          "0.935 \u00b1 0.006"
+        ],
+        [
+          "4",
+          "MapLight",
+          "Jim Notwell",
+          "GitHub, Paper",
+          "N/A",
+          "0.930 \u00b1 0.002"
+        ],
+        [
+          "5",
+          "SimGCN",
+          "Suman Kalyan Bera",
+          "GitHub, Paper",
+          "1,103,000",
+          "0.929 \u00b1 0.010"
+        ],
+        [
+          "6",
+          "AttrMasking",
+          "Kexin Huang",
+          "GitHub, Paper",
+          "2,067,053",
+          "0.929 \u00b1 0.006"
+        ],
+        [
+          "7",
+          "CFA",
+          "Nan Jiang",
+          "GitHub, Paper",
+          "N/A",
+          "0.928 \u00b1 0.008"
+        ]
+      ],
+      "num_tables": 2
+    },
+    "05lipo": {
+      "url": "https://tdcommons.ai/benchmark/admet_group/05lipo/",
+      "title": "Lipo Leaderboard - TDC",
+      "h1": "",
+      "headers": [
+        "Rank",
+        "Model",
+        "Contact",
+        "Link",
+        "#Params",
+        "MAE"
+      ],
+      "top_rows": [
+        [
+          "1",
+          "MiniMol",
+          "Blazej Banaszewski",
+          "GitHub, Paper",
+          "N/A",
+          "0.456 \u00b1 0.008"
+        ],
+        [
+          "2",
+          "Chemprop-RDKit",
+          "Kyle Swanson",
+          "GitHub, Paper",
+          "N/A",
+          "0.467 \u00b1 0.006"
+        ],
+        [
+          "3",
+          "Chemprop",
+          "Kyle Swanson",
+          "GitHub, Paper",
+          "N/A",
+          "0.470 \u00b1 0.009"
+        ],
+        [
+          "4",
+          "BaseBoosting KyQVZ6b2",
+          "David Huang",
+          "GitHub, Paper",
+          "N/A",
+          "0.479 \u00b1 0.007"
+        ],
+        [
+          "5",
+          "ADMETrix",
+          "Rohit Singh Yadav",
+          "GitHub, Paper",
+          "N/A",
+          "0.512 \u00b1 0.010"
+        ],
+        [
+          "6",
+          "CMPNN",
+          "Devansh Amin",
+          "GitHub, Paper",
+          "N/A",
+          "0.515 \u00b1 0.008"
+        ],
+        [
+          "7",
+          "MapLight + GNN",
+          "Jim Notwell",
+          "GitHub, Paper",
+          "N/A",
+          "0.525 \u00b1 0.003"
+        ]
+      ],
+      "num_tables": 2
+    },
+    "06aqsol": {
+      "url": "https://tdcommons.ai/benchmark/admet_group/06aqsol/",
+      "title": "Solubility Leaderboard - TDC",
+      "h1": "",
+      "headers": [
+        "Rank",
+        "Model",
+        "Contact",
+        "Link",
+        "#Params",
+        "MAE"
+      ],
+      "top_rows": [
+        [
+          "1",
+          "MiniMol",
+          "Blazej Banaszewski",
+          "GitHub, Paper",
+          "N/A",
+          "0.741 \u00b1 0.013"
+        ],
+        [
+          "2",
+          "Chemprop-RDKit",
+          "Kyle Swanson",
+          "GitHub, Paper",
+          "N/A",
+          "0.761 \u00b1 0.025"
+        ],
+        [
+          "3",
+          "DeepMol (AutoML)",
+          "DeepMol team",
+          "GitHub, Paper",
+          "N/A",
+          "0.775 \u00b1 0.006"
+        ],
+        [
+          "4",
+          "AttentiveFP",
+          "Kexin Huang",
+          "GitHub, Paper",
+          "300,806",
+          "0.776 \u00b1 0.008"
+        ],
+        [
+          "5",
+          "MapLight + GNN",
+          "Jim Notwell",
+          "GitHub, Paper",
+          "N/A",
+          "0.789 \u00b1 0.003"
+        ],
+        [
+          "6",
+          "MapLight",
+          "Jim Notwell",
+          "GitHub, Paper",
+          "N/A",
+          "0.792 \u00b1 0.002"
+        ],
+        [
+          "7",
+          "CMPNN",
+          "Devansh Amin",
+          "GitHub, Paper",
+          "N/A",
+          "0.796 \u00b1 0.038"
+        ]
+      ],
+      "num_tables": 2
+    },
+    "07bbb": {
+      "url": "https://tdcommons.ai/benchmark/admet_group/07bbb/",
+      "title": "BBB_Martins Leaderboard - TDC",
+      "h1": "",
+      "headers": [
+        "Rank",
+        "Model",
+        "Contact",
+        "Link",
+        "#Params",
+        "AUROC"
+      ],
+      "top_rows": [
+        [
+          "1",
+          "MiniMol",
+          "Blazej Banaszewski",
+          "GitHub, Paper",
+          "N/A",
+          "0.924 \u00b1 0.003"
+        ],
+        [
+          "2",
+          "CFA",
+          "Nan Jiang",
+          "GitHub, Paper",
+          "N/A",
+          "0.920 \u00b1 0.006"
+        ],
+        [
+          "3",
+          "MapLight",
+          "Jim Notwell",
+          "GitHub, Paper",
+          "N/A",
+          "0.916 \u00b1 0.001"
+        ],
+        [
+          "4",
+          "Lantern RADR Ensemble",
+          "Rick Fontenot",
+          "GitHub, Paper",
+          "N/A",
+          "0.915 \u00b1 0.002"
+        ],
+        [
+          "5",
+          "MapLight + GNN",
+          "Jim Notwell",
+          "GitHub, Paper",
+          "N/A",
+          "0.913 \u00b1 0.001"
+        ],
+        [
+          "6",
+          "Lantern RADR Deep Neural Network",
+          "Rick Fontenot",
+          "GitHub, Paper",
+          "N/A",
+          "0.912 \u00b1 0.003"
+        ],
+        [
+          "7",
+          "ZairaChem",
+          "Gemma Turon",
+          "GitHub, Paper",
+          "N/A",
+          "0.910 \u00b1 0.024"
+        ]
+      ],
+      "num_tables": 2
+    },
+    "08ppbr": {
+      "url": "https://tdcommons.ai/benchmark/admet_group/08ppbr/",
+      "title": "PPBR_AZ Leaderboard - TDC",
+      "h1": "",
+      "headers": [
+        "Rank",
+        "Model",
+        "Contact",
+        "Link",
+        "#Params",
+        "MAE"
+      ],
+      "top_rows": [
+        [
+          "1",
+          "Gradient Boost",
+          "Rob Learsch",
+          "GitHub, Paper",
+          "1",
+          "7.440 \u00b1 0.024"
+        ],
+        [
+          "2",
+          "MapLight + GNN",
+          "Jim Notwell",
+          "GitHub, Paper",
+          "N/A",
+          "7.526 \u00b1 0.106"
+        ],
+        [
+          "3",
+          "MapLight",
+          "Jim Notwell",
+          "GitHub, Paper",
+          "N/A",
+          "7.660 \u00b1 0.058"
+        ],
+        [
+          "4",
+          "MiniMol",
+          "Blazej Banaszewski",
+          "GitHub, Paper",
+          "N/A",
+          "7.696 \u00b1 0.125"
+        ],
+        [
+          "5",
+          "Chemprop",
+          "Kyle Swanson",
+          "GitHub, Paper",
+          "N/A",
+          "7.788 \u00b1 0.210"
+        ],
+        [
+          "6",
+          "BaseBoosting KyQVZ6b2",
+          "David Huang",
+          "GitHub, Paper",
+          "N/A",
+          "7.914 \u00b1 0.096"
+        ],
+        [
+          "7",
+          "DeepMol (AutoML)",
+          "DeepMol team",
+          "GitHub, Paper",
+          "N/A",
+          "7.990 \u00b1 0.104"
+        ]
+      ],
+      "num_tables": 2
+    },
+    "09vdss": {
+      "url": "https://tdcommons.ai/benchmark/admet_group/09vdss/",
+      "title": "VDss_Lombardo Leaderboard - TDC",
+      "h1": "",
+      "headers": [
+        "Rank",
+        "Model",
+        "Contact",
+        "Link",
+        "#Params",
+        "Spearman"
+      ],
+      "top_rows": [
+        [
+          "1",
+          "MapLight + GNN",
+          "Jim Notwell",
+          "GitHub, Paper",
+          "N/A",
+          "0.713 \u00b1 0.007"
+        ],
+        [
+          "2",
+          "MapLight",
+          "Jim Notwell",
+          "GitHub, Paper",
+          "N/A",
+          "0.707 \u00b1 0.009"
+        ],
+        [
+          "3",
+          "CFA",
+          "Nan Jiang",
+          "GitHub, Paper",
+          "N/A",
+          "0.628 \u00b1 0.023"
+        ],
+        [
+          "4",
+          "Basic ML",
+          "Nilavo Boral",
+          "GitHub, Paper",
+          "N/A",
+          "0.627 \u00b1 0.010"
+        ],
+        [
+          "5",
+          "Euclia ML model",
+          "Euclia",
+          "GitHub, Paper",
+          "50",
+          "0.609 \u00b1 0.014"
+        ],
+        [
+          "6",
+          "SimGCN",
+          "Suman Kalyan Bera",
+          "GitHub, Paper",
+          "1,103,000",
+          "0.582 \u00b1 0.031"
+        ],
+        [
+          "7",
+          "RDKit2D + MLP (DeepPurpose)",
+          "Kexin Huang",
+          "GitHub, Paper",
+          "633,409",
+          "0.561 \u00b1 0.025"
+        ]
+      ],
+      "num_tables": 2
+    },
+    "10cyp2c9i": {
+      "url": "https://tdcommons.ai/benchmark/admet_group/10cyp2c9i/",
+      "title": "CYP2C9_Veith Leaderboard - TDC",
+      "h1": "",
+      "headers": [
+        "Rank",
+        "Model",
+        "Contact",
+        "Link",
+        "#Params",
+        "AUPRC"
+      ],
+      "top_rows": [
+        [
+          "1",
+          "MapLight + GNN",
+          "Jim Notwell",
+          "GitHub, Paper",
+          "N/A",
+          "0.859 \u00b1 0.001"
+        ],
+        [
+          "2",
+          "ContextPred",
+          "Kexin Huang",
+          "GitHub, Paper",
+          "2,067,053",
+          "0.839 \u00b1 0.003"
+        ],
+        [
+          "3",
+          "AttrMasking",
+          "Kexin Huang",
+          "GitHub, Paper",
+          "2,067,053",
+          "0.829 \u00b1 0.003"
+        ],
+        [
+          "4",
+          "MiniMol",
+          "Blazej Banaszewski",
+          "GitHub, Paper",
+          "N/A",
+          "0.823 \u00b1 0.006"
+        ],
+        [
+          "5",
+          "ADMETrix",
+          "Rohit Singh Yadav",
+          "GitHub, Paper",
+          "N/A",
+          "0.789 \u00b1 0.004"
+        ],
+        [
+          "6",
+          "ZairaChem",
+          "Gemma Turon",
+          "GitHub, Paper",
+          "N/A",
+          "0.786 \u00b1 0.004"
+        ],
+        [
+          "7",
+          "MapLight",
+          "Jim Notwell",
+          "GitHub, Paper",
+          "N/A",
+          "0.783 \u00b1 0.002"
+        ]
+      ],
+      "num_tables": 2
+    },
+    "11cyp2d6i": {
+      "url": "https://tdcommons.ai/benchmark/admet_group/11cyp2d6i/",
+      "title": "CYP2D6_Veith Leaderboard - TDC",
+      "h1": "",
+      "headers": [
+        "Rank",
+        "Model",
+        "Contact",
+        "Link",
+        "#Params",
+        "AUPRC"
+      ],
+      "top_rows": [
+        [
+          "1",
+          "MapLight + GNN",
+          "Jim Notwell",
+          "GitHub, Paper",
+          "N/A",
+          "0.790 \u00b1 0.001"
+        ],
+        [
+          "2",
+          "ContextPred",
+          "Kexin Huang",
+          "GitHub, Paper",
+          "2,067,053",
+          "0.739 \u00b1 0.005"
+        ],
+        [
+          "3",
+          "MapLight",
+          "Jim Notwell",
+          "GitHub, Paper",
+          "N/A",
+          "0.723 \u00b1 0.003"
+        ],
+        [
+          "4",
+          "AttrMasking",
+          "Kexin Huang",
+          "GitHub, Paper",
+          "2,067,053",
+          "0.721 \u00b1 0.009"
+        ],
+        [
+          "5",
+          "MiniMol",
+          "Blazej Banaszewski",
+          "GitHub, Paper",
+          "N/A",
+          "0.719 \u00b1 0.004"
+        ],
+        [
+          "6",
+          "ADMETrix",
+          "Rohit Singh Yadav",
+          "GitHub, Paper",
+          "N/A",
+          "0.718 \u00b1 0.006"
+        ],
+        [
+          "7",
+          "DeepMol (AutoML)",
+          "DeepMol team",
+          "GitHub, Paper",
+          "N/A",
+          "0.685 \u00b1 0.000"
+        ]
+      ],
+      "num_tables": 2
+    },
+    "12cyp3a4i": {
+      "url": "https://tdcommons.ai/benchmark/admet_group/12cyp3a4i/",
+      "title": "CYP3A4_Veith Leaderboard - TDC",
+      "h1": "",
+      "headers": [
+        "Rank",
+        "Model",
+        "Contact",
+        "Link",
+        "#Params",
+        "AUPRC"
+      ],
+      "top_rows": [
+        [
+          "1",
+          "MapLight + GNN",
+          "Jim Notwell",
+          "GitHub, Paper",
+          "N/A",
+          "0.916 \u00b1 0.000"
+        ],
+        [
+          "2",
+          "ContextPred",
+          "Kexin Huang",
+          "GitHub, Paper",
+          "2,067,053",
+          "0.904 \u00b1 0.002"
+        ],
+        [
+          "3",
+          "AttrMasking",
+          "Kexin Huang",
+          "GitHub, Paper",
+          "2,067,053",
+          "0.902 \u00b1 0.002"
+        ],
+        [
+          "4",
+          "ADMETrix",
+          "Rohit Singh Yadav",
+          "GitHub, Paper",
+          "N/A",
+          "0.884 \u00b1 0.001"
+        ],
+        [
+          "5",
+          "MapLight",
+          "Jim Notwell",
+          "GitHub, Paper",
+          "N/A",
+          "0.881 \u00b1 0.001"
+        ],
+        [
+          "6",
+          "MiniMol",
+          "Blazej Banaszewski",
+          "GitHub, Paper",
+          "N/A",
+          "0.877 \u00b1 0.001"
+        ],
+        [
+          "7",
+          "Chemprop-RDKit",
+          "Kyle Swanson",
+          "GitHub, Paper",
+          "N/A",
+          "0.876 \u00b1 0.003"
+        ]
+      ],
+      "num_tables": 2
+    },
+    "13cyp2c9s": {
+      "url": "https://tdcommons.ai/benchmark/admet_group/13cyp2c9s/",
+      "title": "CYP2C9_Substrate_CarbonMangels Leaderboard - TDC",
+      "h1": "",
+      "headers": [
+        "Rank",
+        "Model",
+        "Contact",
+        "Link",
+        "#Params",
+        "AUPRC"
+      ],
+      "top_rows": [
+        [
+          "1",
+          "MiniMol",
+          "Blazej Banaszewski",
+          "GitHub, Paper",
+          "N/A",
+          "0.474 \u00b1 0.025"
+        ],
+        [
+          "2",
+          "ZairaChem",
+          "Gemma Turon",
+          "GitHub, Paper",
+          "N/A",
+          "0.441 \u00b1 0.033"
+        ],
+        [
+          "3",
+          "MapLight + GNN",
+          "Jim Notwell",
+          "GitHub, Paper",
+          "N/A",
+          "0.437 \u00b1 0.008"
+        ],
+        [
+          "4",
+          "Random Forest",
+          "Andrew Li",
+          "GitHub, Paper",
+          "9",
+          "0.437 \u00b1 0.022"
+        ],
+        [
+          "5",
+          "SimGCN",
+          "Suman Kalyan Bera",
+          "GitHub, Paper",
+          "1,103,000",
+          "0.433 \u00b1 0.017"
+        ],
+        [
+          "6",
+          "CFA",
+          "Nan Jiang",
+          "GitHub, Paper",
+          "N/A",
+          "0.417 \u00b1 0.010"
+        ],
+        [
+          "7",
+          "DeepMol (AutoML)",
+          "DeepMol team",
+          "GitHub, Paper",
+          "N/A",
+          "0.417 \u00b1 0.005"
+        ]
+      ],
+      "num_tables": 2
+    },
+    "14cyp2d6s": {
+      "url": "https://tdcommons.ai/benchmark/admet_group/14cyp2d6s/",
+      "title": "CYP2D6_Substrate_CarbonMangels Leaderboard - TDC",
+      "h1": "",
+      "headers": [
+        "Rank",
+        "Model",
+        "Contact",
+        "Link",
+        "#Params",
+        "AUPRC"
+      ],
+      "top_rows": [
+        [
+          "1",
+          "ContextPred",
+          "Kexin Huang",
+          "GitHub, Paper",
+          "2,067,053",
+          "0.736 \u00b1 0.024"
+        ],
+        [
+          "2",
+          "DeepMol (AutoML)",
+          "DeepMol team",
+          "GitHub, Paper",
+          "N/A",
+          "0.731 \u00b1 0.037"
+        ],
+        [
+          "3",
+          "MapLight + GNN",
+          "Jim Notwell",
+          "GitHub, Paper",
+          "N/A",
+          "0.720 \u00b1 0.002"
+        ],
+        [
+          "4",
+          "MapLight",
+          "Jim Notwell",
+          "GitHub, Paper",
+          "N/A",
+          "0.713 \u00b1 0.009"
+        ],
+        [
+          "5",
+          "CFA",
+          "Nan Jiang",
+          "GitHub, Paper",
+          "N/A",
+          "0.704 \u00b1 0.015"
+        ],
+        [
+          "6",
+          "AttrMasking",
+          "Kexin Huang",
+          "GitHub, Paper",
+          "2,067,053",
+          "0.704 \u00b1 0.028"
+        ],
+        [
+          "7",
+          "MiniMol",
+          "Blazej Banaszewski",
+          "GitHub, Paper",
+          "N/A",
+          "0.695 \u00b1 0.032"
+        ]
+      ],
+      "num_tables": 2
+    },
+    "15cyp3a4s": {
+      "url": "https://tdcommons.ai/benchmark/admet_group/15cyp3a4s/",
+      "title": "CYP3A4_Substrate_CarbonMangels Leaderboard - TDC",
+      "h1": "",
+      "headers": [
+        "Rank",
+        "Model",
+        "Contact",
+        "Link",
+        "#Params",
+        "AUROC"
+      ],
+      "top_rows": [
+        [
+          "1",
+          "CFA",
+          "Nan Jiang",
+          "GitHub, Paper",
+          "N/A",
+          "0.667 \u00b1 0.019"
+        ],
+        [
+          "2",
+          "MiniMol",
+          "Blazej Banaszewski",
+          "GitHub, Paper",
+          "N/A",
+          "0.663 \u00b1 0.008"
+        ],
+        [
+          "3",
+          "CNN (DeepPurpose)",
+          "Kexin Huang",
+          "GitHub, Paper",
+          "226,625",
+          "0.662 \u00b1 0.031"
+        ],
+        [
+          "4",
+          "DeepMol (AutoML)",
+          "DeepMol team",
+          "GitHub, Paper",
+          "N/A",
+          "0.655 \u00b1 0.003"
+        ],
+        [
+          "5",
+          "MapLight",
+          "Jim Notwell",
+          "GitHub, Paper",
+          "N/A",
+          "0.650 \u00b1 0.006"
+        ],
+        [
+          "6",
+          "MapLight + GNN",
+          "Jim Notwell",
+          "GitHub, Paper",
+          "N/A",
+          "0.647 \u00b1 0.008"
+        ],
+        [
+          "7",
+          "SimGCN",
+          "Suman Kalyan Bera",
+          "GitHub, Paper",
+          "1,103,000",
+          "0.640 \u00b1 0.016"
+        ]
+      ],
+      "num_tables": 2
+    },
+    "16halflife": {
+      "url": "https://tdcommons.ai/benchmark/admet_group/16halflife/",
+      "title": "Half_Life_Obach Leaderboard - TDC",
+      "h1": "",
+      "headers": [
+        "Rank",
+        "Model",
+        "Contact",
+        "Link",
+        "#Params",
+        "Spearman"
+      ],
+      "top_rows": [
+        [
+          "1",
+          "CFA",
+          "Nan Jiang",
+          "GitHub, Paper",
+          "N/A",
+          "0.576 \u00b1 0.025"
+        ],
+        [
+          "2",
+          "MapLight",
+          "Jim Notwell",
+          "GitHub, Paper",
+          "N/A",
+          "0.562 \u00b1 0.008"
+        ],
+        [
+          "3",
+          "MapLight + GNN",
+          "Jim Notwell",
+          "GitHub, Paper",
+          "N/A",
+          "0.557 \u00b1 0.034"
+        ],
+        [
+          "4",
+          "Euclia ML model",
+          "Euclia",
+          "GitHub, Paper",
+          "50",
+          "0.547 \u00b1 0.032"
+        ],
+        [
+          "5",
+          "Voting Regressor (KNN, SVM)",
+          "Euclia",
+          "GitHub, Paper",
+          "5",
+          "0.544 \u00b1 0.034"
+        ],
+        [
+          "6",
+          "MiniMol",
+          "Blazej Banaszewski",
+          "GitHub, Paper",
+          "N/A",
+          "0.495 \u00b1 0.042"
+        ],
+        [
+          "7",
+          "DeepMol (AutoML)",
+          "DeepMol team",
+          "GitHub, Paper",
+          "N/A",
+          "0.485 \u00b1 0.039"
+        ]
+      ],
+      "num_tables": 2
+    },
+    "17clhepa": {
+      "url": "https://tdcommons.ai/benchmark/admet_group/17clhepa/",
+      "title": "Clearance_Hepatocyte_AZ Leaderboard - TDC",
+      "h1": "",
+      "headers": [
+        "Rank",
+        "Model",
+        "Contact",
+        "Link",
+        "#Params",
+        "Spearman"
+      ],
+      "top_rows": [
+        [
+          "1",
+          "CFA",
+          "Nan Jiang",
+          "GitHub, Paper",
+          "N/A",
+          "0.536 \u00b1 0.020"
+        ],
+        [
+          "2",
+          "MapLight + GNN",
+          "Jim Notwell",
+          "GitHub, Paper",
+          "N/A",
+          "0.498 \u00b1 0.009"
+        ],
+        [
+          "3",
+          "MapLight",
+          "Jim Notwell",
+          "GitHub, Paper",
+          "N/A",
+          "0.466 \u00b1 0.012"
+        ],
+        [
+          "4",
+          "ADMETrix",
+          "Rohit Singh Yadav",
+          "GitHub, Paper",
+          "N/A",
+          "0.447 \u00b1 0.028"
+        ],
+        [
+          "5",
+          "MiniMol",
+          "Blazej Banaszewski",
+          "GitHub, Paper",
+          "N/A",
+          "0.446 \u00b1 0.029"
+        ],
+        [
+          "6",
+          "Basic ML",
+          "Nilavo Boral",
+          "GitHub, Paper",
+          "N/A",
+          "0.440 \u00b1 0.003"
+        ],
+        [
+          "7",
+          "DeepMol (AutoML)",
+          "DeepMol team",
+          "GitHub, Paper",
+          "N/A",
+          "0.440 \u00b1 0.011"
+        ]
+      ],
+      "num_tables": 2
+    },
+    "18clmicro": {
+      "url": "https://tdcommons.ai/benchmark/admet_group/18clmicro/",
+      "title": "Clearance_Microsome_AZ Leaderboard - TDC",
+      "h1": "",
+      "headers": [
+        "Rank",
+        "Model",
+        "Contact",
+        "Link",
+        "#Params",
+        "Spearman"
+      ],
+      "top_rows": [
+        [
+          "1",
+          "MapLight + GNN",
+          "Jim Notwell",
+          "GitHub, Paper",
+          "N/A",
+          "0.630 \u00b1 0.010"
+        ],
+        [
+          "2",
+          "MiniMol",
+          "Blazej Banaszewski",
+          "GitHub, Paper",
+          "N/A",
+          "0.628 \u00b1 0.005"
+        ],
+        [
+          "3",
+          "MapLight",
+          "Jim Notwell",
+          "GitHub, Paper",
+          "N/A",
+          "0.626 \u00b1 0.008"
+        ],
+        [
+          "4",
+          "CFA",
+          "Nan Jiang",
+          "GitHub, Paper",
+          "N/A",
+          "0.625 \u00b1 0.012"
+        ],
+        [
+          "5",
+          "RFStacker",
+          "Andrew Li",
+          "GitHub, Paper",
+          "1,858,225",
+          "0.625 \u00b1 0.002"
+        ],
+        [
+          "6",
+          "Chemprop-RDKit",
+          "Kyle Swanson",
+          "GitHub, Paper",
+          "N/A",
+          "0.599 \u00b1 0.025"
+        ],
+        [
+          "7",
+          "SimGCN",
+          "Suman Kalyan Bera",
+          "GitHub, Paper",
+          "1,103,000",
+          "0.597 \u00b1 0.025"
+        ]
+      ],
+      "num_tables": 2
+    },
+    "19ld50": {
+      "url": "https://tdcommons.ai/benchmark/admet_group/19ld50/",
+      "title": "LD50_Zhu Leaderboard - TDC",
+      "h1": "",
+      "headers": [
+        "Rank",
+        "Model",
+        "Contact",
+        "Link",
+        "#Params",
+        "MAE"
+      ],
+      "top_rows": [
+        [
+          "1",
+          "BaseBoosting KyQVZ6b2",
+          "David Huang",
+          "GitHub, Paper",
+          "N/A",
+          "0.552 \u00b1 0.009"
+        ],
+        [
+          "2",
+          "ADMETrix",
+          "Rohit Singh Yadav",
+          "GitHub, Paper",
+          "N/A",
+          "0.573 \u00b1 0.010"
+        ],
+        [
+          "3",
+          "MiniMol",
+          "Blazej Banaszewski",
+          "GitHub, Paper",
+          "N/A",
+          "0.585 \u00b1 0.008"
+        ],
+        [
+          "4",
+          "MACCS keys + autoML",
+          "Alexander Scarlat",
+          "GitHub, Paper",
+          "N/A",
+          "0.588 \u00b1 0.005"
+        ],
+        [
+          "5",
+          "Chemprop",
+          "Kyle Swanson",
+          "GitHub, Paper",
+          "N/A",
+          "0.606 \u00b1 0.024"
+        ],
+        [
+          "6",
+          "DeepMol (AutoML)",
+          "DeepMol team",
+          "GitHub, Paper",
+          "N/A",
+          "0.614 \u00b1 0.004"
+        ],
+        [
+          "7",
+          "MapLight",
+          "Jim Notwell",
+          "GitHub, Paper",
+          "N/A",
+          "0.621 \u00b1 0.003"
+        ]
+      ],
+      "num_tables": 2
+    },
+    "20herg": {
+      "url": "https://tdcommons.ai/benchmark/admet_group/20herg/",
+      "title": "hERG Leaderboard - TDC",
+      "h1": "",
+      "headers": [
+        "Rank",
+        "Model",
+        "Contact",
+        "Link",
+        "#Params",
+        "AUROC"
+      ],
+      "top_rows": [
+        [
+          "1",
+          "MapLight + GNN",
+          "Jim Notwell",
+          "GitHub, Paper",
+          "N/A",
+          "0.880 \u00b1 0.002"
+        ],
+        [
+          "2",
+          "CFA",
+          "Nan Jiang",
+          "GitHub, Paper",
+          "N/A",
+          "0.875 \u00b1 0.014"
+        ],
+        [
+          "3",
+          "SimGCN",
+          "Suman Kalyan Bera",
+          "GitHub, Paper",
+          "1,103,000",
+          "0.874 \u00b1 0.014"
+        ],
+        [
+          "4",
+          "MapLight",
+          "Jim Notwell",
+          "GitHub, Paper",
+          "N/A",
+          "0.871 \u00b1 0.004"
+        ],
+        [
+          "5",
+          "ZairaChem",
+          "Gemma Turon",
+          "GitHub, Paper",
+          "N/A",
+          "0.856 \u00b1 0.009"
+        ],
+        [
+          "6",
+          "MiniMol",
+          "Blazej Banaszewski",
+          "GitHub, Paper",
+          "N/A",
+          "0.846 \u00b1 0.016"
+        ],
+        [
+          "7",
+          "RDKit2D + MLP (DeepPurpose)",
+          "Kexin Huang",
+          "GitHub, Paper",
+          "633,409",
+          "0.841 \u00b1 0.020"
+        ]
+      ],
+      "num_tables": 2
+    },
+    "21ames": {
+      "url": "https://tdcommons.ai/benchmark/admet_group/21ames/",
+      "title": "AMES Leaderboard - TDC",
+      "h1": "",
+      "headers": [
+        "Rank",
+        "Model",
+        "Contact",
+        "Link",
+        "#Params",
+        "AUROC"
+      ],
+      "top_rows": [
+        [
+          "1",
+          "ZairaChem",
+          "Gemma Turon",
+          "GitHub, Paper",
+          "N/A",
+          "0.871 \u00b1 0.002"
+        ],
+        [
+          "2",
+          "ADMETrix",
+          "Rohit Singh Yadav",
+          "GitHub, Paper",
+          "N/A",
+          "0.870 \u00b1 0.006"
+        ],
+        [
+          "3",
+          "MapLight + GNN",
+          "Jim Notwell",
+          "GitHub, Paper",
+          "N/A",
+          "0.869 \u00b1 0.002"
+        ],
+        [
+          "4",
+          "MapLight",
+          "Jim Notwell",
+          "GitHub, Paper",
+          "N/A",
+          "0.868 \u00b1 0.002"
+        ],
+        [
+          "5",
+          "CFA",
+          "Nan Jiang",
+          "GitHub, Paper",
+          "N/A",
+          "0.852 \u00b1 0.005"
+        ],
+        [
+          "6",
+          "Chemprop-RDKit",
+          "Kyle Swanson",
+          "GitHub, Paper",
+          "N/A",
+          "0.850 \u00b1 0.004"
+        ],
+        [
+          "7",
+          "MiniMol",
+          "Blazej Banaszewski",
+          "GitHub, Paper",
+          "N/A",
+          "0.849 \u00b1 0.004"
+        ]
+      ],
+      "num_tables": 2
+    },
+    "22dili": {
+      "url": "https://tdcommons.ai/benchmark/admet_group/22dili/",
+      "title": "DILI Leaderboard - TDC",
+      "h1": "",
+      "headers": [
+        "Rank",
+        "Model",
+        "Contact",
+        "Link",
+        "#Params",
+        "AUROC"
+      ],
+      "top_rows": [
+        [
+          "1",
+          "MiniMol",
+          "Blazej Banaszewski",
+          "GitHub, Paper",
+          "N/A",
+          "0.956 \u00b1 0.006"
+        ],
+        [
+          "2",
+          "ZairaChem",
+          "Gemma Turon",
+          "GitHub, Paper",
+          "N/A",
+          "0.925 \u00b1 0.005"
+        ],
+        [
+          "3",
+          "AttrMasking",
+          "Kexin Huang",
+          "GitHub, Paper",
+          "2,067,053",
+          "0.919 \u00b1 0.008"
+        ],
+        [
+          "4",
+          "CFA",
+          "Nan Jiang",
+          "GitHub, Paper",
+          "N/A",
+          "0.919 \u00b1 0.014"
+        ],
+        [
+          "5",
+          "MapLight + GNN",
+          "Jim Notwell",
+          "GitHub, Paper",
+          "N/A",
+          "0.917 \u00b1 0.005"
+        ],
+        [
+          "6",
+          "SimGCN",
+          "Suman Kalyan Bera",
+          "GitHub, Paper",
+          "1,103,000",
+          "0.909 \u00b1 0.011"
+        ],
+        [
+          "7",
+          "ADMETrix",
+          "Rohit Singh Yadav",
+          "GitHub, Paper",
+          "N/A",
+          "0.906 \u00b1 0.016"
+        ]
+      ],
+      "num_tables": 2
+    }
+  },
+  "submission_snippet": " ] = y_pred group . evaluate ( predictions ) # {'caco2_wang': {'mae': 0.234}} Follow the instructions on how to use the BenchmarkGroup class and obtain training, validation, and test sets, and how to submit your model to the leaderboard. For every dataset in the benchmark group, we use the scaffold split to partition the dataset into training, validation, and test sets. We hold out 20% data samples for the test set. The performance metrics are: For binary classification: AUROC is used when the number of positive and negative samples are similar. AUPRC is used when the number of positive samples are much smaller than negative samples. For regression: MAE is used for majority of benchmarks. Spearman's correlation coefficient is used for benchmarks that depend on factors beyond the chemical structure. We encourage submissions that reports results for the entire benchmark group. Still, we welcome and accept submissions that report partial results, for example, submissions with results for just one out of five ADMET categories. Benchmark Data Summary Absorption Absorption measures how a drug travels from the site of administration to site of action. Dataset Unit Size Task Metric Dataset Split Caco2 cm/s 906 Regression MAE Scaffold HIA % 578 Binary AUROC Scaffold Pgp % 1,212 Binary AUROC Scaffold Bioav % 640 Binary AUROC Scaffold Lipo log-ratio 4,200 Regression MAE Scaffold AqSol log mol/L 9,982 Regression MAE Scaffold Distribution Drug distribution refers to how drug moves to and from the various tissues of the body and the amount of drugs in the tissues. Dataset Unit Size Task Metric Dataset Split BBB % 1,975 Binary AUROC Scaffold PPBR % 1,797 Regression MAE Scaffold VDss L/k"
+}

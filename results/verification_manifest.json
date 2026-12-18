@@ -1,0 +1,564 @@
+{
+  "status": "PASSED",
+  "endpoints_verified": {
+    "dili": {
+      "metric": "roc-auc",
+      "verified_5seed_mean": 0.94,
+      "verified_5seed_std": 0.003,
+      "ablations_verified": {
+        "multikernel": [
+          0.935,
+          0.002
+        ],
+        "catboost": [
+          0.925,
+          0.004
+        ],
+        "lightgbm": [
+          0.935,
+          0.003
+        ],
+        "xgboost": [
+          0.934,
+          0.004
+        ],
+        "fusionnet": [
+          0.918,
+          0.009
+        ],
+        "dmpnn": [
+          0.901,
+          0.008
+        ]
+      },
+      "split_audit": {
+        "n_train_val": 379,
+        "n_test": 96,
+        "canon_smiles_overlap": 0,
+        "inchikey14_overlap": 0,
+        "murcko_scaffold_overlap": 0
+      },
+      "xtransfer_audit": {
+        "n_aux_features": 21,
+        "total_dropped_aux_molecules": 2167
+      },
+      "live_sota_1_model": "MiniMol",
+      "live_sota_1_score": "0.956 \u00b1 0.006",
+      "delta_vs_sota_1": -0.016,
+      "implied_live_rank": "#2"
+    },
+    "hia_hou": {
+      "metric": "roc-auc",
+      "verified_5seed_mean": 0.99,
+      "verified_5seed_std": 0.001,
+      "ablations_verified": {
+        "multikernel": [
+          0.989,
+          0.001
+        ],
+        "catboost": [
+          0.986,
+          0.001
+        ],
+        "lightgbm": [
+          0.987,
+          0.001
+        ],
+        "xgboost": [
+          0.984,
+          0.002
+        ],
+        "fusionnet": [
+          0.975,
+          0.004
+        ],
+        "dmpnn": [
+          0.988,
+          0.002
+        ]
+      },
+      "split_audit": {
+        "n_train_val": 461,
+        "n_test": 117,
+        "canon_smiles_overlap": 0,
+        "inchikey14_overlap": 0,
+        "murcko_scaffold_overlap": 0
+      },
+      "xtransfer_audit": {
+        "n_aux_features": 21,
+        "total_dropped_aux_molecules": 1646
+      },
+      "live_sota_1_model": "MiniMol",
+      "live_sota_1_score": "0.993 \u00b1 0.005",
+      "delta_vs_sota_1": -0.003,
+      "implied_live_rank": "#2"
+    },
+    "bioavailability_ma": {
+      "metric": "roc-auc",
+      "verified_5seed_mean": 0.742,
+      "verified_5seed_std": 0.006,
+      "ablations_verified": {
+        "multikernel": [
+          0.708,
+          0.001
+        ],
+        "catboost": [
+          0.731,
+          0.011
+        ],
+        "lightgbm": [
+          0.726,
+          0.005
+        ],
+        "xgboost": [
+          0.718,
+          0.01
+        ],
+        "fusionnet": [
+          0.75,
+          0.014
+        ],
+        "dmpnn": [
+          0.723,
+          0.014
+        ]
+      },
+      "split_audit": {
+        "n_train_val": 512,
+        "n_test": 128,
+        "canon_smiles_overlap": 0,
+        "inchikey14_overlap": 0,
+        "murcko_scaffold_overlap": 0
+      },
+      "xtransfer_audit": {
+        "n_aux_features": 21,
+        "total_dropped_aux_molecules": 1890
+      },
+      "live_sota_1_model": "MiniMol",
+      "live_sota_1_score": "0.942 \u00b1 0.002",
+      "delta_vs_sota_1": -0.2,
+      "implied_live_rank": ">7"
+    },
+    "herg": {
+      "metric": "roc-auc",
+      "verified_5seed_mean": 0.842,
+      "verified_5seed_std": 0.008,
+      "ablations_verified": {
+        "multikernel": [
+          0.84,
+          0.001
+        ],
+        "catboost": [
+          0.853,
+          0.008
+        ],
+        "lightgbm": [
+          0.848,
+          0.004
+        ],
+        "xgboost": [
+          0.854,
+          0.006
+        ],
+        "fusionnet": [
+          0.772,
+          0.018
+        ],
+        "dmpnn": [
+          0.832,
+          0.015
+        ]
+      },
+      "split_audit": {
+        "n_train_val": 523,
+        "n_test": 132,
+        "canon_smiles_overlap": 0,
+        "inchikey14_overlap": 6,
+        "murcko_scaffold_overlap": 0
+      },
+      "xtransfer_audit": {
+        "n_aux_features": 21,
+        "total_dropped_aux_molecules": 742
+      },
+      "live_sota_1_model": "MapLight + GNN",
+      "live_sota_1_score": "0.880 \u00b1 0.002",
+      "delta_vs_sota_1": -0.038,
+      "implied_live_rank": "#7"
+    },
+    "half_life_obach": {
+      "metric": "spearman",
+      "verified_5seed_mean": 0.597,
+      "verified_5seed_std": 0.004,
+      "ablations_verified": {
+        "multikernel": [
+          0.592,
+          0.005
+        ],
+        "catboost": [
+          0.565,
+          0.015
+        ],
+        "lightgbm": [
+          0.561,
+          0.014
+        ],
+        "xgboost": [
+          0.556,
+          0.009
+        ],
+        "fusionnet": [
+          0.604,
+          0.011
+        ],
+        "dmpnn": [
+          0.542,
+          0.009
+        ]
+      },
+      "split_audit": {
+        "n_train_val": 532,
+        "n_test": 135,
+        "canon_smiles_overlap": 0,
+        "inchikey14_overlap": 0,
+        "murcko_scaffold_overlap": 0
+      },
+      "xtransfer_audit": {
+        "n_aux_features": 21,
+        "total_dropped_aux_molecules": 1794
+      },
+      "live_sota_1_model": "CFA",
+      "live_sota_1_score": "0.576 \u00b1 0.025",
+      "delta_vs_sota_1": 0.021,
+      "implied_live_rank": "#1"
+    },
+    "caco2_wang": {
+      "metric": "mae",
+      "verified_5seed_mean": 0.305,
+      "verified_5seed_std": 0.012,
+      "ablations_verified": {
+        "multikernel": [
+          0.298,
+          0.0
+        ],
+        "catboost": [
+          0.283,
+          0.006
+        ],
+        "lightgbm": [
+          0.293,
+          0.007
+        ],
+        "xgboost": [
+          0.292,
+          0.002
+        ],
+        "fusionnet": [
+          0.322,
+          0.021
+        ],
+        "dmpnn": [
+          0.37,
+          0.011
+        ]
+      },
+      "split_audit": {
+        "n_train_val": 728,
+        "n_test": 182,
+        "canon_smiles_overlap": 0,
+        "inchikey14_overlap": 0,
+        "murcko_scaffold_overlap": 0
+      },
+      "xtransfer_audit": {
+        "n_aux_features": 21,
+        "total_dropped_aux_molecules": 969
+      },
+      "live_sota_1_model": "CaliciBoost",
+      "live_sota_1_score": "0.256 \u00b1 0.006",
+      "delta_vs_sota_1": 0.049,
+      "implied_live_rank": ">7"
+    },
+    "clearance_hepatocyte_az": {
+      "metric": "spearman",
+      "verified_5seed_mean": 0.495,
+      "verified_5seed_std": 0.004,
+      "ablations_verified": {
+        "multikernel": [
+          0.484,
+          0.007
+        ],
+        "catboost": [
+          0.486,
+          0.007
+        ],
+        "lightgbm": [
+          0.495,
+          0.004
+        ],
+        "xgboost": [
+          0.492,
+          0.007
+        ],
+        "fusionnet": [
+          0.472,
+          0.005
+        ],
+        "dmpnn": [
+          0.472,
+          0.004
+        ]
+      },
+      "split_audit": {
+        "n_train_val": 970,
+        "n_test": 243,
+        "canon_smiles_overlap": 0,
+        "inchikey14_overlap": 0,
+        "murcko_scaffold_overlap": 0
+      },
+      "xtransfer_audit": {
+        "n_aux_features": 21,
+        "total_dropped_aux_molecules": 7256
+      },
+      "live_sota_1_model": "CFA",
+      "live_sota_1_score": "0.536 \u00b1 0.020",
+      "delta_vs_sota_1": -0.041,
+      "implied_live_rank": "#3"
+    },
+    "bbb_martins": {
+      "metric": "roc-auc",
+      "verified_5seed_mean": 0.921,
+      "verified_5seed_std": 0.002,
+      "ablations_verified": {
+        "multikernel": [
+          0.913,
+          0.001
+        ],
+        "catboost": [
+          0.918,
+          0.003
+        ],
+        "lightgbm": [
+          0.918,
+          0.003
+        ],
+        "xgboost": [
+          0.918,
+          0.003
+        ],
+        "fusionnet": [
+          0.895,
+          0.006
+        ],
+        "dmpnn": [
+          0.921,
+          0.007
+        ]
+      },
+      "split_audit": {
+        "n_train_val": 1624,
+        "n_test": 406,
+        "canon_smiles_overlap": 0,
+        "inchikey14_overlap": 1,
+        "murcko_scaffold_overlap": 0
+      },
+      "xtransfer_audit": {
+        "n_aux_features": 21,
+        "total_dropped_aux_molecules": 1972
+      },
+      "live_sota_1_model": "MiniMol",
+      "live_sota_1_score": "0.924 \u00b1 0.003",
+      "delta_vs_sota_1": -0.003,
+      "implied_live_rank": "#2"
+    },
+    "lipophilicity_astrazeneca": {
+      "metric": "mae",
+      "verified_5seed_mean": 0.469,
+      "verified_5seed_std": 0.004,
+      "ablations_verified": {
+        "multikernel": [
+          0.525,
+          0.001
+        ],
+        "catboost": [
+          0.53,
+          0.002
+        ],
+        "lightgbm": [
+          0.528,
+          0.002
+        ],
+        "xgboost": [
+          0.509,
+          0.002
+        ],
+        "fusionnet": [
+          0.484,
+          0.004
+        ],
+        "dmpnn": [
+          0.474,
+          0.004
+        ]
+      },
+      "split_audit": {
+        "n_train_val": 3360,
+        "n_test": 840,
+        "canon_smiles_overlap": 0,
+        "inchikey14_overlap": 0,
+        "murcko_scaffold_overlap": 0
+      },
+      "xtransfer_audit": {
+        "n_aux_features": 21,
+        "total_dropped_aux_molecules": 2462
+      },
+      "live_sota_1_model": "MiniMol",
+      "live_sota_1_score": "0.456 \u00b1 0.008",
+      "delta_vs_sota_1": 0.013,
+      "implied_live_rank": "#3"
+    },
+    "ames": {
+      "metric": "roc-auc",
+      "verified_5seed_mean": 0.872,
+      "verified_5seed_std": 0.001,
+      "ablations_verified": {
+        "multikernel": [
+          0.845,
+          0.0
+        ],
+        "catboost": [
+          0.854,
+          0.003
+        ],
+        "lightgbm": [
+          0.86,
+          0.001
+        ],
+        "xgboost": [
+          0.86,
+          0.004
+        ],
+        "fusionnet": [
+          0.862,
+          0.003
+        ],
+        "dmpnn": [
+          0.868,
+          0.002
+        ]
+      },
+      "split_audit": {
+        "n_train_val": 5821,
+        "n_test": 1457,
+        "canon_smiles_overlap": 0,
+        "inchikey14_overlap": 3,
+        "murcko_scaffold_overlap": 0
+      },
+      "xtransfer_audit": {
+        "n_aux_features": 21,
+        "total_dropped_aux_molecules": 2580
+      },
+      "live_sota_1_model": "ZairaChem",
+      "live_sota_1_score": "0.871 \u00b1 0.002",
+      "delta_vs_sota_1": 0.001,
+      "implied_live_rank": "#1"
+    },
+    "solubility_aqsoldb": {
+      "metric": "mae",
+      "verified_5seed_mean": 0.717,
+      "verified_5seed_std": 0.002,
+      "ablations_verified": {
+        "multikernel": [
+          0.777,
+          0.0
+        ],
+        "catboost": [
+          0.845,
+          0.003
+        ],
+        "lightgbm": [
+          0.782,
+          0.003
+        ],
+        "xgboost": [
+          0.741,
+          0.01
+        ],
+        "fusionnet": [
+          0.74,
+          0.005
+        ],
+        "dmpnn": [
+          0.741,
+          0.004
+        ]
+      },
+      "split_audit": {
+        "n_train_val": 7985,
+        "n_test": 1997,
+        "canon_smiles_overlap": 0,
+        "inchikey14_overlap": 0,
+        "murcko_scaffold_overlap": 0
+      },
+      "xtransfer_audit": {
+        "n_aux_features": 21,
+        "total_dropped_aux_molecules": 4044
+      },
+      "live_sota_1_model": "MiniMol",
+      "live_sota_1_score": "0.741 \u00b1 0.013",
+      "delta_vs_sota_1": -0.024,
+      "implied_live_rank": "#1"
+    },
+    "cyp2c9_veith": {
+      "metric": "pr-auc",
+      "verified_5seed_mean": 0.803,
+      "verified_5seed_std": 0.001,
+      "ablations_verified": {
+        "multikernel": [
+          0.769,
+          0.0
+        ],
+        "catboost": [
+          0.797,
+          0.001
+        ],
+        "lightgbm": [
+          0.799,
+          0.001
+        ],
+        "xgboost": [
+          0.797,
+          0.002
+        ],
+        "fusionnet": [
+          0.794,
+          0.004
+        ],
+        "dmpnn": [
+          0.79,
+          0.001
+        ]
+      },
+      "split_audit": {
+        "n_train_val": 9673,
+        "n_test": 2419,
+        "canon_smiles_overlap": 0,
+        "inchikey14_overlap": 1,
+        "murcko_scaffold_overlap": 0
+      },
+      "xtransfer_audit": {
+        "n_aux_features": 21,
+        "total_dropped_aux_molecules": 4980
+      },
+      "live_sota_1_model": "MapLight + GNN",
+      "live_sota_1_score": "0.859 \u00b1 0.001",
+      "delta_vs_sota_1": -0.056,
+      "implied_live_rank": "#5"
+    }
+  },
+  "checks_passed": 12,
+  "checks_failed": 0,
+  "sha256_manifest": {
+    "feature_bank.npz": "17d92b2cbf7d0ab000990ccacab9bb06756ae977f7a455372aa98a139c743e77",
+    "tdc_admet_results.json": "d392376d4fe4ec8d9d3992ec49012b112da51a6f08561bfbf9142d281c0b54f1",
+    "tdc_predictions_5seeds.npz": "30d4fc9fc15ecab2f1d49c742845a8ebf0a52e10c7c53ec6be00d0d2eb17cb71"
+  }
+}

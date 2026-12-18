@@ -1,0 +1,23 @@
+{
+  "DYRK1A": {
+    "target_chembl_id": "CHEMBL2292",
+    "mechanism": "Human pancreatic beta-cell proliferation (DYRK1A-NFAT axis)",
+    "unique_compounds_le_500nM": 1242,
+    "unique_compounds_lt_100nM": 738,
+    "unique_compounds_lt_20nM": 332
+  },
+  "TYK2": {
+    "target_chembl_id": "CHEMBL3553",
+    "mechanism": "Autoimmune beta-cell protection (IFN-alpha / TYK2-STAT1/2 axis)",
+    "unique_compounds_le_500nM": 1474,
+    "unique_compounds_lt_100nM": 888,
+    "unique_compounds_lt_20nM": 391
+  },
+  "JAK1": {
+    "target_chembl_id": "CHEMBL2835",
+    "mechanism": "Autoimmune beta-cell preservation (JAK1-STAT axis; BANDIT NEJM 2023)",
+    "unique_compounds_le_500nM": 1492,
+    "unique_compounds_lt_100nM": 1316,
+    "unique_compounds_lt_20nM": 1007
+  }
+}

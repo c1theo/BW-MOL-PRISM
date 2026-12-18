@@ -1,0 +1,18 @@
+# Core scientific stack
+numpy>=1.24.0,<2.3.0
+scipy>=1.11.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+
+# Cheminformatics & Harvard/Stanford TDC benchmark suite
+rdkit>=2023.9.1
+PyTDC>=0.4.1
+
+# Deep learning & self-supervised chemical language models
+torch>=2.1.0
+transformers>=4.38.0
+
+# Gradient-boosted decision tree triad
+catboost>=1.2.2
+lightgbm>=4.1.0
+xgboost>=2.0.0

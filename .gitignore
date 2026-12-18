@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+tdc_data/
+results/feature_bank.npz
+results/t1d_screen_feature_bank.npz
+results/t1d_full_screened_library.csv
+chembl_t1d_bioactivities.csv
+.DS_Store
+Thumbs.db
