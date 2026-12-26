@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+title: "BW-MOL-PRISM: Multi-Paradigm Molecular Representation and Learning for Harvard-Stanford TDC ADMET"
+message: "If you use BW-MOL-PRISM results, verification artifacts, or preprints, please cite this repository as below."
+type: software
+authors:
+  - family-names: Coleman
+    given-names: Theo
+    affiliation: "BespokeWorks AI Ltd, Birmingham, United Kingdom"
+    email: "theo@bespokeworks.ai"
+repository-code: "https://github.com/c1theo/BW-MOL-PRISM"
+url: "https://bespokeworks.ai"
+license: MIT
+version: "2.1"
+date-released: "2026-12-26"
+keywords:
+  - admet
+  - drug-discovery
+  - therapeutics-data-commons
+  - molecular-property-prediction
+  - chemoinformatics
+  - tabular-foundation-models
+references:
+  - type: article
+    title: "BW-MOL-PRISM v1: Multi-Paradigm Molecular Property Prediction on TDC ADMET"
+    authors:
+      - family-names: Coleman
+        given-names: Theo
+    doi: "10.26434/chemrxiv.15014528/v1"
+    year: 2026
